@@ -1,0 +1,2988 @@
+{
+  "version": 1,
+  "id": "drowned-line",
+  "title": "The Drowned Line",
+  "intro": "Sixty years ago the sea took the Meridian Railway in one night. Tracks, stations and sleeping passengers went under. The capital built new wards on the high ground and stopped printing the old maps.\n\nThis week the rails began to hum. Lamps lit in flooded signal boxes. Boilers with no fire in them grew warm. A freight that never arrived was heard moving under Loft Street.\n\nNow something vast has walked out of the eastern surf, wearing the wreck of a train. It may want the old boilers, the lost freight or the signals that once ruled the line. Nobody agrees which.\n\nTwo older creatures have woken as well. One circles the northern stations. One digs beneath the western sidings. Both hate the giant, and neither can say what it plans. The army is collecting scrapings from the giant's hide. Some officers talk of a weapon. Others talk only of holding out until the tide turns.",
+  "map": {
+    "width": 32,
+    "height": 24,
+    "base": "plains",
+    "tiles": [
+      {
+        "q": 0,
+        "r": 0,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 1,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 2,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 3,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 4,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 5,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 6,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 7,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 8,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 9,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 10,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 11,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 12,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 13,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 14,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 15,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 16,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 17,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 18,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 19,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 20,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 21,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 22,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 23,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 0,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 1,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 2,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 3,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 4,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 5,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 6,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 7,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 18,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 19,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 20,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 21,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 22,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 23,
+        "terrain": "sea"
+      },
+      {
+        "q": 2,
+        "r": -1,
+        "terrain": "sea"
+      },
+      {
+        "q": 2,
+        "r": 0,
+        "terrain": "sea"
+      },
+      {
+        "q": 2,
+        "r": 19,
+        "terrain": "mountain"
+      },
+      {
+        "q": 2,
+        "r": 20,
+        "terrain": "mountain"
+      },
+      {
+        "q": 2,
+        "r": 21,
+        "terrain": "sea"
+      },
+      {
+        "q": 2,
+        "r": 22,
+        "terrain": "sea"
+      },
+      {
+        "q": 3,
+        "r": -1,
+        "terrain": "sea"
+      },
+      {
+        "q": 3,
+        "r": 19,
+        "terrain": "mountain"
+      },
+      {
+        "q": 3,
+        "r": 20,
+        "terrain": "mountain"
+      },
+      {
+        "q": 3,
+        "r": 21,
+        "terrain": "sea"
+      },
+      {
+        "q": 3,
+        "r": 22,
+        "terrain": "sea"
+      },
+      {
+        "q": 4,
+        "r": -2,
+        "terrain": "sea"
+      },
+      {
+        "q": 4,
+        "r": 18,
+        "terrain": "mountain"
+      },
+      {
+        "q": 4,
+        "r": 19,
+        "terrain": "mountain"
+      },
+      {
+        "q": 4,
+        "r": 20,
+        "terrain": "sea"
+      },
+      {
+        "q": 4,
+        "r": 21,
+        "terrain": "sea"
+      },
+      {
+        "q": 5,
+        "r": -2,
+        "terrain": "sea"
+      },
+      {
+        "q": 5,
+        "r": 18,
+        "terrain": "mountain"
+      },
+      {
+        "q": 5,
+        "r": 19,
+        "terrain": "mountain"
+      },
+      {
+        "q": 5,
+        "r": 20,
+        "terrain": "mountain"
+      },
+      {
+        "q": 5,
+        "r": 21,
+        "terrain": "sea"
+      },
+      {
+        "q": 6,
+        "r": -3,
+        "terrain": "sea"
+      },
+      {
+        "q": 6,
+        "r": -2,
+        "terrain": "sea"
+      },
+      {
+        "q": 6,
+        "r": 19,
+        "terrain": "mountain"
+      },
+      {
+        "q": 6,
+        "r": 20,
+        "terrain": "sea"
+      },
+      {
+        "q": 7,
+        "r": -3,
+        "terrain": "sea"
+      },
+      {
+        "q": 7,
+        "r": -2,
+        "terrain": "sea"
+      },
+      {
+        "q": 7,
+        "r": 20,
+        "terrain": "sea"
+      },
+      {
+        "q": 8,
+        "r": -4,
+        "terrain": "sea"
+      },
+      {
+        "q": 8,
+        "r": -3,
+        "terrain": "sea"
+      },
+      {
+        "q": 8,
+        "r": 19,
+        "terrain": "sea"
+      },
+      {
+        "q": 9,
+        "r": -4,
+        "terrain": "sea"
+      },
+      {
+        "q": 9,
+        "r": -3,
+        "terrain": "sea"
+      },
+      {
+        "q": 9,
+        "r": -2,
+        "terrain": "sea"
+      },
+      {
+        "q": 9,
+        "r": 19,
+        "terrain": "sea"
+      },
+      {
+        "q": 10,
+        "r": -5,
+        "terrain": "sea"
+      },
+      {
+        "q": 10,
+        "r": -4,
+        "terrain": "sea"
+      },
+      {
+        "q": 10,
+        "r": -3,
+        "terrain": "sea"
+      },
+      {
+        "q": 10,
+        "r": 18,
+        "terrain": "sea"
+      },
+      {
+        "q": 11,
+        "r": -5,
+        "terrain": "sea"
+      },
+      {
+        "q": 11,
+        "r": -4,
+        "terrain": "sea"
+      },
+      {
+        "q": 11,
+        "r": 12,
+        "terrain": "mountain"
+      },
+      {
+        "q": 11,
+        "r": 13,
+        "terrain": "mountain"
+      },
+      {
+        "q": 11,
+        "r": 14,
+        "terrain": "mountain"
+      },
+      {
+        "q": 11,
+        "r": 15,
+        "terrain": "mountain"
+      },
+      {
+        "q": 11,
+        "r": 18,
+        "terrain": "sea"
+      },
+      {
+        "q": 12,
+        "r": -6,
+        "terrain": "sea"
+      },
+      {
+        "q": 12,
+        "r": -5,
+        "terrain": "sea"
+      },
+      {
+        "q": 12,
+        "r": 10,
+        "terrain": "mountain"
+      },
+      {
+        "q": 12,
+        "r": 11,
+        "terrain": "mountain"
+      },
+      {
+        "q": 12,
+        "r": 12,
+        "terrain": "mountain"
+      },
+      {
+        "q": 12,
+        "r": 13,
+        "terrain": "mountain"
+      },
+      {
+        "q": 12,
+        "r": 14,
+        "terrain": "mountain"
+      },
+      {
+        "q": 12,
+        "r": 17,
+        "terrain": "sea"
+      },
+      {
+        "q": 13,
+        "r": -6,
+        "terrain": "sea"
+      },
+      {
+        "q": 13,
+        "r": -5,
+        "terrain": "sea"
+      },
+      {
+        "q": 13,
+        "r": 9,
+        "terrain": "mountain"
+      },
+      {
+        "q": 13,
+        "r": 10,
+        "terrain": "mountain"
+      },
+      {
+        "q": 13,
+        "r": 11,
+        "terrain": "mountain"
+      },
+      {
+        "q": 13,
+        "r": 12,
+        "terrain": "mountain"
+      },
+      {
+        "q": 13,
+        "r": 13,
+        "terrain": "mountain"
+      },
+      {
+        "q": 13,
+        "r": 14,
+        "terrain": "mountain"
+      },
+      {
+        "q": 13,
+        "r": 17,
+        "terrain": "sea"
+      },
+      {
+        "q": 14,
+        "r": -7,
+        "terrain": "sea"
+      },
+      {
+        "q": 14,
+        "r": -6,
+        "terrain": "sea"
+      },
+      {
+        "q": 14,
+        "r": 9,
+        "terrain": "mountain"
+      },
+      {
+        "q": 14,
+        "r": 10,
+        "terrain": "mountain"
+      },
+      {
+        "q": 14,
+        "r": 11,
+        "terrain": "mountain"
+      },
+      {
+        "q": 14,
+        "r": 12,
+        "terrain": "mountain"
+      },
+      {
+        "q": 14,
+        "r": 16,
+        "terrain": "sea"
+      },
+      {
+        "q": 15,
+        "r": -7,
+        "terrain": "sea"
+      },
+      {
+        "q": 15,
+        "r": -3,
+        "terrain": "mountain"
+      },
+      {
+        "q": 15,
+        "r": -2,
+        "terrain": "mountain"
+      },
+      {
+        "q": 15,
+        "r": 16,
+        "terrain": "sea"
+      },
+      {
+        "q": 16,
+        "r": -8,
+        "terrain": "sea"
+      },
+      {
+        "q": 16,
+        "r": -5,
+        "terrain": "mountain"
+      },
+      {
+        "q": 16,
+        "r": -4,
+        "terrain": "mountain"
+      },
+      {
+        "q": 16,
+        "r": -3,
+        "terrain": "mountain"
+      },
+      {
+        "q": 16,
+        "r": -2,
+        "terrain": "mountain"
+      },
+      {
+        "q": 16,
+        "r": 15,
+        "terrain": "sea"
+      },
+      {
+        "q": 17,
+        "r": -8,
+        "terrain": "sea"
+      },
+      {
+        "q": 17,
+        "r": -5,
+        "terrain": "mountain"
+      },
+      {
+        "q": 17,
+        "r": -4,
+        "terrain": "mountain"
+      },
+      {
+        "q": 17,
+        "r": -3,
+        "terrain": "mountain"
+      },
+      {
+        "q": 17,
+        "r": -2,
+        "terrain": "mountain"
+      },
+      {
+        "q": 17,
+        "r": 15,
+        "terrain": "sea"
+      },
+      {
+        "q": 18,
+        "r": -9,
+        "terrain": "sea"
+      },
+      {
+        "q": 18,
+        "r": -5,
+        "terrain": "mountain"
+      },
+      {
+        "q": 18,
+        "r": -4,
+        "terrain": "mountain"
+      },
+      {
+        "q": 18,
+        "r": 13,
+        "terrain": "sea"
+      },
+      {
+        "q": 18,
+        "r": 14,
+        "terrain": "sea"
+      },
+      {
+        "q": 19,
+        "r": -9,
+        "terrain": "sea"
+      },
+      {
+        "q": 19,
+        "r": 13,
+        "terrain": "sea"
+      },
+      {
+        "q": 19,
+        "r": 14,
+        "terrain": "sea"
+      },
+      {
+        "q": 20,
+        "r": -10,
+        "terrain": "sea"
+      },
+      {
+        "q": 20,
+        "r": 12,
+        "terrain": "sea"
+      },
+      {
+        "q": 20,
+        "r": 13,
+        "terrain": "sea"
+      },
+      {
+        "q": 21,
+        "r": -10,
+        "terrain": "sea"
+      },
+      {
+        "q": 21,
+        "r": 12,
+        "terrain": "sea"
+      },
+      {
+        "q": 21,
+        "r": 13,
+        "terrain": "sea"
+      },
+      {
+        "q": 22,
+        "r": -11,
+        "terrain": "sea"
+      },
+      {
+        "q": 22,
+        "r": 10,
+        "terrain": "sea"
+      },
+      {
+        "q": 22,
+        "r": 11,
+        "terrain": "sea"
+      },
+      {
+        "q": 22,
+        "r": 12,
+        "terrain": "sea"
+      },
+      {
+        "q": 23,
+        "r": -11,
+        "terrain": "sea"
+      },
+      {
+        "q": 23,
+        "r": 10,
+        "terrain": "sea"
+      },
+      {
+        "q": 23,
+        "r": 11,
+        "terrain": "sea"
+      },
+      {
+        "q": 23,
+        "r": 12,
+        "terrain": "sea"
+      },
+      {
+        "q": 24,
+        "r": -12,
+        "terrain": "sea"
+      },
+      {
+        "q": 24,
+        "r": -11,
+        "terrain": "sea"
+      },
+      {
+        "q": 24,
+        "r": 9,
+        "terrain": "sea"
+      },
+      {
+        "q": 24,
+        "r": 10,
+        "terrain": "sea"
+      },
+      {
+        "q": 24,
+        "r": 11,
+        "terrain": "sea"
+      },
+      {
+        "q": 25,
+        "r": -12,
+        "terrain": "sea"
+      },
+      {
+        "q": 25,
+        "r": -11,
+        "terrain": "sea"
+      },
+      {
+        "q": 25,
+        "r": -1,
+        "terrain": "mountain"
+      },
+      {
+        "q": 25,
+        "r": 0,
+        "terrain": "mountain"
+      },
+      {
+        "q": 25,
+        "r": 9,
+        "terrain": "sea"
+      },
+      {
+        "q": 25,
+        "r": 10,
+        "terrain": "sea"
+      },
+      {
+        "q": 25,
+        "r": 11,
+        "terrain": "sea"
+      },
+      {
+        "q": 26,
+        "r": -13,
+        "terrain": "sea"
+      },
+      {
+        "q": 26,
+        "r": -12,
+        "terrain": "sea"
+      },
+      {
+        "q": 26,
+        "r": -11,
+        "terrain": "sea"
+      },
+      {
+        "q": 26,
+        "r": -2,
+        "terrain": "mountain"
+      },
+      {
+        "q": 26,
+        "r": -1,
+        "terrain": "mountain"
+      },
+      {
+        "q": 26,
+        "r": 8,
+        "terrain": "sea"
+      },
+      {
+        "q": 26,
+        "r": 9,
+        "terrain": "sea"
+      },
+      {
+        "q": 26,
+        "r": 10,
+        "terrain": "sea"
+      },
+      {
+        "q": 27,
+        "r": -13,
+        "terrain": "sea"
+      },
+      {
+        "q": 27,
+        "r": -12,
+        "terrain": "sea"
+      },
+      {
+        "q": 27,
+        "r": -11,
+        "terrain": "sea"
+      },
+      {
+        "q": 27,
+        "r": 8,
+        "terrain": "sea"
+      },
+      {
+        "q": 27,
+        "r": 9,
+        "terrain": "sea"
+      },
+      {
+        "q": 27,
+        "r": 10,
+        "terrain": "sea"
+      },
+      {
+        "q": 28,
+        "r": -14,
+        "terrain": "sea"
+      },
+      {
+        "q": 28,
+        "r": -13,
+        "terrain": "sea"
+      },
+      {
+        "q": 28,
+        "r": -12,
+        "terrain": "sea"
+      },
+      {
+        "q": 28,
+        "r": -11,
+        "terrain": "sea"
+      },
+      {
+        "q": 28,
+        "r": -10,
+        "terrain": "sea"
+      },
+      {
+        "q": 28,
+        "r": -9,
+        "terrain": "sea"
+      },
+      {
+        "q": 28,
+        "r": -8,
+        "terrain": "sea"
+      },
+      {
+        "q": 28,
+        "r": -7,
+        "terrain": "sea"
+      },
+      {
+        "q": 28,
+        "r": -6,
+        "terrain": "sea"
+      },
+      {
+        "q": 28,
+        "r": -5,
+        "terrain": "sea"
+      },
+      {
+        "q": 28,
+        "r": 7,
+        "terrain": "sea"
+      },
+      {
+        "q": 28,
+        "r": 8,
+        "terrain": "sea"
+      },
+      {
+        "q": 28,
+        "r": 9,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": -14,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": -13,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": -12,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": -11,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": -10,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": -9,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": -8,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": -7,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": -6,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": -5,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": -4,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": -3,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": -2,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": -1,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": 0,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": 1,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": 2,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": 8,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": 9,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -15,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -14,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -13,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -12,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -11,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -10,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -9,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -8,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -7,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -6,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -5,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -4,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -3,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -2,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -1,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": 0,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": 1,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": 2,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": 3,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": 4,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": 5,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": 6,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": 7,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": 8,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -15,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -14,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -13,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -12,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -11,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -10,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -9,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -8,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -7,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -6,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -5,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -4,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -3,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -2,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -1,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": 0,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": 1,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": 2,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": 3,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": 4,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": 5,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": 6,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": 7,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": 8,
+        "terrain": "sea"
+      },
+      {
+        "q": 16,
+        "r": 8,
+        "terrain": "city"
+      },
+      {
+        "q": 17,
+        "r": 7,
+        "terrain": "city"
+      },
+      {
+        "q": 16,
+        "r": 7,
+        "terrain": "city"
+      },
+      {
+        "q": 15,
+        "r": 9,
+        "terrain": "city"
+      },
+      {
+        "q": 17,
+        "r": 8,
+        "terrain": "city"
+      },
+      {
+        "q": 16,
+        "r": 9,
+        "terrain": "city"
+      },
+      {
+        "q": 18,
+        "r": 7,
+        "terrain": "city"
+      },
+      {
+        "q": 15,
+        "r": 8,
+        "terrain": "city"
+      },
+      {
+        "q": 17,
+        "r": 6,
+        "terrain": "city"
+      },
+      {
+        "q": 15,
+        "r": 10,
+        "terrain": "city"
+      },
+      {
+        "q": 18,
+        "r": 8,
+        "terrain": "city"
+      },
+      {
+        "q": 15,
+        "r": 7,
+        "terrain": "city"
+      },
+      {
+        "q": 18,
+        "r": 6,
+        "terrain": "city"
+      },
+      {
+        "q": 17,
+        "r": 9,
+        "terrain": "city"
+      },
+      {
+        "q": 16,
+        "r": 6,
+        "terrain": "city"
+      },
+      {
+        "q": 14,
+        "r": 8,
+        "terrain": "city"
+      },
+      {
+        "q": 16,
+        "r": 10,
+        "terrain": "city"
+      },
+      {
+        "q": 17,
+        "r": 5,
+        "terrain": "city"
+      },
+      {
+        "q": 19,
+        "r": 7,
+        "terrain": "city"
+      },
+      {
+        "q": 15,
+        "r": 11,
+        "terrain": "city"
+      }
+    ],
+    "sites": [
+      {
+        "id": "district0",
+        "kind": "district",
+        "at": {
+          "q": 16,
+          "r": 8
+        },
+        "name": "Ward 1"
+      },
+      {
+        "id": "district1",
+        "kind": "district",
+        "at": {
+          "q": 17,
+          "r": 7
+        },
+        "name": "Ward 2"
+      },
+      {
+        "id": "district2",
+        "kind": "district",
+        "at": {
+          "q": 16,
+          "r": 7
+        },
+        "name": "Ward 3"
+      },
+      {
+        "id": "district3",
+        "kind": "district",
+        "at": {
+          "q": 15,
+          "r": 9
+        },
+        "name": "Ward 4"
+      },
+      {
+        "id": "district4",
+        "kind": "district",
+        "at": {
+          "q": 17,
+          "r": 8
+        },
+        "name": "Ward 5"
+      },
+      {
+        "id": "district5",
+        "kind": "district",
+        "at": {
+          "q": 16,
+          "r": 9
+        },
+        "name": "Ward 6"
+      },
+      {
+        "id": "district6",
+        "kind": "district",
+        "at": {
+          "q": 18,
+          "r": 7
+        },
+        "name": "Ward 7"
+      },
+      {
+        "id": "district7",
+        "kind": "district",
+        "at": {
+          "q": 15,
+          "r": 8
+        },
+        "name": "Ward 8"
+      },
+      {
+        "id": "district8",
+        "kind": "district",
+        "at": {
+          "q": 17,
+          "r": 6
+        },
+        "name": "Ward 9"
+      },
+      {
+        "id": "district9",
+        "kind": "district",
+        "at": {
+          "q": 15,
+          "r": 10
+        },
+        "name": "Ward 10"
+      },
+      {
+        "id": "district10",
+        "kind": "district",
+        "at": {
+          "q": 18,
+          "r": 8
+        },
+        "name": "Ward 11"
+      },
+      {
+        "id": "district11",
+        "kind": "district",
+        "at": {
+          "q": 15,
+          "r": 7
+        },
+        "name": "Ward 12"
+      },
+      {
+        "id": "district12",
+        "kind": "district",
+        "at": {
+          "q": 18,
+          "r": 6
+        },
+        "name": "Ward 13"
+      },
+      {
+        "id": "district13",
+        "kind": "district",
+        "at": {
+          "q": 17,
+          "r": 9
+        },
+        "name": "Ward 14"
+      },
+      {
+        "id": "district14",
+        "kind": "district",
+        "at": {
+          "q": 16,
+          "r": 6
+        },
+        "name": "Ward 15"
+      },
+      {
+        "id": "district15",
+        "kind": "district",
+        "at": {
+          "q": 14,
+          "r": 8
+        },
+        "name": "Ward 16"
+      },
+      {
+        "id": "district16",
+        "kind": "district",
+        "at": {
+          "q": 16,
+          "r": 10
+        },
+        "name": "Ward 17"
+      },
+      {
+        "id": "district17",
+        "kind": "district",
+        "at": {
+          "q": 17,
+          "r": 5
+        },
+        "name": "Ward 18"
+      },
+      {
+        "id": "district18",
+        "kind": "district",
+        "at": {
+          "q": 19,
+          "r": 7
+        },
+        "name": "Ward 19"
+      },
+      {
+        "id": "district19",
+        "kind": "district",
+        "at": {
+          "q": 15,
+          "r": 11
+        },
+        "name": "Ward 20"
+      },
+      {
+        "id": "lair1",
+        "kind": "lair",
+        "at": {
+          "q": 23,
+          "r": -5
+        },
+        "name": "The High Roost"
+      },
+      {
+        "id": "feeding4",
+        "kind": "feeding",
+        "at": {
+          "q": 14,
+          "r": -5
+        },
+        "name": "Amber Fen Halt"
+      },
+      {
+        "id": "lair0",
+        "kind": "lair",
+        "at": {
+          "q": 11,
+          "r": 16
+        },
+        "name": "The Deep Cutting"
+      },
+      {
+        "id": "town0",
+        "kind": "town",
+        "at": {
+          "q": 6,
+          "r": 3
+        },
+        "name": "Millrace Junction"
+      },
+      {
+        "id": "reactor3",
+        "kind": "reactor",
+        "at": {
+          "q": 8,
+          "r": 14
+        },
+        "name": "Cinder Boilerhouse"
+      },
+      {
+        "id": "relic0",
+        "kind": "relic",
+        "at": {
+          "q": 1,
+          "r": 16
+        },
+        "name": "The Glass Engine"
+      },
+      {
+        "id": "reactor0",
+        "kind": "reactor",
+        "at": {
+          "q": 15,
+          "r": 0
+        },
+        "name": "Halyard Boilerhouse"
+      },
+      {
+        "id": "town2",
+        "kind": "town",
+        "at": {
+          "q": 17,
+          "r": 12
+        },
+        "name": "Loft Street"
+      },
+      {
+        "id": "feeding2",
+        "kind": "feeding",
+        "at": {
+          "q": 27,
+          "r": -2
+        },
+        "name": "Flint Vents"
+      },
+      {
+        "id": "feeding3",
+        "kind": "feeding",
+        "at": {
+          "q": 4,
+          "r": 17
+        },
+        "name": "Brine Sidings"
+      },
+      {
+        "id": "feeding0",
+        "kind": "feeding",
+        "at": {
+          "q": 2,
+          "r": 4
+        },
+        "name": "Kelp Platform"
+      },
+      {
+        "id": "shrine1",
+        "kind": "shrine",
+        "at": {
+          "q": 27,
+          "r": 7
+        },
+        "name": "Moss Signal Box"
+      },
+      {
+        "id": "reactor2",
+        "kind": "reactor",
+        "at": {
+          "q": 22,
+          "r": 8
+        },
+        "name": "Weir Boilerhouse"
+      },
+      {
+        "id": "shrine3",
+        "kind": "shrine",
+        "at": {
+          "q": 4,
+          "r": 8
+        },
+        "name": "Wind Signal Box"
+      },
+      {
+        "id": "shrine4",
+        "kind": "shrine",
+        "at": {
+          "q": 24,
+          "r": -9
+        },
+        "name": "Heron Signal Box"
+      },
+      {
+        "id": "reactor1",
+        "kind": "reactor",
+        "at": {
+          "q": 3,
+          "r": 0
+        },
+        "name": "Lantern Boilerhouse"
+      },
+      {
+        "id": "shrine2",
+        "kind": "shrine",
+        "at": {
+          "q": 7,
+          "r": 18
+        },
+        "name": "Reed Signal Box"
+      },
+      {
+        "id": "shrine0",
+        "kind": "shrine",
+        "at": {
+          "q": 17,
+          "r": 2
+        },
+        "name": "Bell Signal Box"
+      },
+      {
+        "id": "base1",
+        "kind": "base",
+        "at": {
+          "q": 19,
+          "r": -8
+        },
+        "name": "Camp Tern"
+      },
+      {
+        "id": "relic2",
+        "kind": "relic",
+        "at": {
+          "q": 9,
+          "r": -1
+        },
+        "name": "The Long Carriage"
+      },
+      {
+        "id": "feeding1",
+        "kind": "feeding",
+        "at": {
+          "q": 13,
+          "r": 6
+        },
+        "name": "Sulphur Cut"
+      },
+      {
+        "id": "town1",
+        "kind": "town",
+        "at": {
+          "q": 22,
+          "r": 1
+        },
+        "name": "Saffron Yard"
+      },
+      {
+        "id": "relic1",
+        "kind": "relic",
+        "at": {
+          "q": 27,
+          "r": -6
+        },
+        "name": "The Tide Terminus"
+      },
+      {
+        "id": "town4",
+        "kind": "town",
+        "at": {
+          "q": 20,
+          "r": -6
+        },
+        "name": "Nine Wells"
+      },
+      {
+        "id": "base2",
+        "kind": "base",
+        "at": {
+          "q": 5,
+          "r": 13
+        },
+        "name": "Gannet Field"
+      },
+      {
+        "id": "base0",
+        "kind": "base",
+        "at": {
+          "q": 25,
+          "r": 4
+        },
+        "name": "Fort Alder"
+      },
+      {
+        "id": "town3",
+        "kind": "town",
+        "at": {
+          "q": 8,
+          "r": 10
+        },
+        "name": "Low Bridge"
+      }
+    ]
+  },
+  "units": [
+    {
+      "id": "titan",
+      "seat": "titan",
+      "kind": "titan",
+      "at": {
+        "q": 31,
+        "r": 5
+      }
+    },
+    {
+      "id": "flyer",
+      "seat": "flyer",
+      "kind": "flyer",
+      "at": {
+        "q": 23,
+        "r": -5
+      }
+    },
+    {
+      "id": "burrower",
+      "seat": "burrower",
+      "kind": "burrower",
+      "at": {
+        "q": 11,
+        "r": 16
+      }
+    },
+    {
+      "id": "carrier",
+      "seat": "humans",
+      "kind": "carrier",
+      "at": {
+        "q": 1,
+        "r": 3
+      }
+    },
+    {
+      "id": "ship",
+      "seat": "humans",
+      "kind": "ship",
+      "at": {
+        "q": 1,
+        "r": 2
+      }
+    },
+    {
+      "id": "jets0",
+      "seat": "humans",
+      "kind": "aircraft",
+      "at": {
+        "q": 20,
+        "r": -8
+      }
+    },
+    {
+      "id": "tanks0",
+      "seat": "humans",
+      "kind": "tank",
+      "at": {
+        "q": 20,
+        "r": -9
+      }
+    },
+    {
+      "id": "jets1",
+      "seat": "humans",
+      "kind": "aircraft",
+      "at": {
+        "q": 6,
+        "r": 13
+      }
+    },
+    {
+      "id": "tanks1",
+      "seat": "humans",
+      "kind": "tank",
+      "at": {
+        "q": 6,
+        "r": 12
+      }
+    },
+    {
+      "id": "jets2",
+      "seat": "humans",
+      "kind": "aircraft",
+      "at": {
+        "q": 26,
+        "r": 4
+      }
+    }
+  ],
+  "paths": [
+    {
+      "id": "titan-boilers",
+      "seat": "titan",
+      "title": "Raise Steam",
+      "privateIntro": "The old boilers still remember fire. Wake two of them, feed the heat with the city, and sound the bell that starts the line again.",
+      "plan": {
+        "type": "sequence",
+        "plans": [
+          {
+            "type": "step",
+            "step": {
+              "id": "boilers-weir",
+              "privateText": "Go to Weir Boilerhouse and wake its boiler.",
+              "tell": "The giant heads west from the surf and works at a site near the south-east shore.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "reactor2"
+                  ]
+                },
+                "count": 1,
+                "cost": 3
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "boilers-wards",
+              "privateText": "Crush five wards of the capital for fuel.",
+              "tell": "The giant enters the capital and flattens wards.",
+              "condition": {
+                "type": "destroy",
+                "sites": {
+                  "kind": "district"
+                },
+                "count": 5
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "boilers-halyard",
+              "privateText": "Go north to Halyard Boilerhouse and wake its boiler.",
+              "tell": "The giant leaves the wards and stops at an old railway building.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "reactor0"
+                  ]
+                },
+                "count": 1,
+                "cost": 3
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "boilers-bell",
+              "privateText": "Hold Bell Signal Box for two rounds while the steam rises.",
+              "tell": "The giant stands still and the rails around it shake.",
+              "condition": {
+                "type": "hold",
+                "site": "shrine0",
+                "rounds": 2
+              }
+            }
+          }
+        ]
+      },
+      "reward": {
+        "type": "win"
+      }
+    },
+    {
+      "id": "titan-freight",
+      "seat": "titan",
+      "title": "The Night Freight",
+      "privateIntro": "One freight never reached the coast. Its sealed wagon lies under Loft Street. Deliver it, and the drowned will follow you.",
+      "plan": {
+        "type": "sequence",
+        "plans": [
+          {
+            "type": "step",
+            "step": {
+              "id": "freight-moss",
+              "privateText": "Go to Moss Signal Box and set the points.",
+              "tell": "The giant heads west from the surf and works at a site near the south-east shore.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "shrine1"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "freight-wagon",
+              "privateText": "Dig the sealed wagon out of Loft Street and carry it to the Tide Terminus.",
+              "tell": "The giant visits the southern edge of the capital, then moves off slowly.",
+              "condition": {
+                "type": "carry",
+                "from": "town2",
+                "to": "relic1"
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "freight-vents",
+              "privateText": "Hold Flint Vents for two rounds while the wagon thaws.",
+              "tell": "The giant stands still and the rails around it shake.",
+              "condition": {
+                "type": "hold",
+                "site": "feeding2",
+                "rounds": 2
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "freight-yard",
+              "privateText": "Go to Saffron Yard and call the passengers aboard.",
+              "tell": "The giant leaves its resting place and makes for an old railway stop.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "town1"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          }
+        ]
+      },
+      "reward": {
+        "type": "win"
+      }
+    },
+    {
+      "id": "titan-signals",
+      "seat": "titan",
+      "title": "All Signals Red",
+      "privateIntro": "Men drowned this line by closing its signals. Close theirs. Silence the fort, the yard and the bell, then break the city they guarded.",
+      "plan": {
+        "type": "sequence",
+        "plans": [
+          {
+            "type": "step",
+            "step": {
+              "id": "signals-fort",
+              "privateText": "Go to Fort Alder and tear up its signal wires.",
+              "tell": "The giant heads west from the surf and works at a site near the south-east shore.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "base0"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "signals-yard",
+              "privateText": "Go to Saffron Yard and tear up its signal wires.",
+              "tell": "The giant stops at an old railway site east of the capital.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "town1"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "signals-bell",
+              "privateText": "Go to Bell Signal Box and silence it.",
+              "tell": "The giant lingers at an old railway building north of the capital.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "shrine0"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "signals-wards",
+              "privateText": "Crush six wards of the capital.",
+              "tell": "The giant enters the capital and flattens wards.",
+              "condition": {
+                "type": "destroy",
+                "sites": {
+                  "kind": "district"
+                },
+                "count": 6
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "signals-loft",
+              "privateText": "Go to Loft Street and break the last switch.",
+              "tell": "The giant visits the southern edge of the capital.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "town2"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "signals-weir",
+              "privateText": "Hold Weir Boilerhouse for one round until the current dies.",
+              "tell": "The giant stands still and the rails around it shake.",
+              "condition": {
+                "type": "hold",
+                "site": "reactor2",
+                "rounds": 1
+              }
+            }
+          }
+        ]
+      },
+      "reward": {
+        "type": "win"
+      }
+    },
+    {
+      "id": "flyer-lamps",
+      "seat": "flyer",
+      "title": "Lamps for the Lost",
+      "privateIntro": "The drowned passengers still look for a light. Carry the glow west along the northern stations and they will lend you their strength.",
+      "plan": {
+        "type": "sequence",
+        "plans": [
+          {
+            "type": "step",
+            "step": {
+              "id": "lamps-wells",
+              "privateText": "Go to Nine Wells and light the platform lamp.",
+              "tell": "The flyer leaves its roost and heads west.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "town4"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "lamps-carriage",
+              "privateText": "Go to the Long Carriage and light its windows.",
+              "tell": "The flyer crosses the northern marsh and lands beside old track.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "relic2"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "lamps-kelp",
+              "privateText": "Hold Kelp Platform for two rounds while the lost gather.",
+              "tell": "The flyer settles in the north-west and does not leave.",
+              "condition": {
+                "type": "hold",
+                "site": "feeding0",
+                "rounds": 2
+              }
+            }
+          }
+        ]
+      },
+      "reward": {
+        "type": "upgrade",
+        "attack": {
+          "lever": "upgradeAttack"
+        },
+        "health": {
+          "lever": "upgradeHealth"
+        }
+      }
+    },
+    {
+      "id": "flyer-ember",
+      "seat": "flyer",
+      "title": "The Amber Coal",
+      "privateIntro": "A living coal burns under Amber Fen. Lantern Boilerhouse has been cold for sixty years. Bring them together and bathe in the heat.",
+      "plan": {
+        "type": "sequence",
+        "plans": [
+          {
+            "type": "step",
+            "step": {
+              "id": "ember-tern",
+              "privateText": "Fly to Camp Tern and catch the sea wind.",
+              "tell": "The flyer leaves its roost and heads west.",
+              "condition": {
+                "type": "reach",
+                "sites": {
+                  "ids": [
+                    "base1"
+                  ]
+                },
+                "count": 1
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "ember-coal",
+              "privateText": "Take the coal from Amber Fen Halt and carry it to Lantern Boilerhouse.",
+              "tell": "The flyer drops to the northern marsh, then flies on towards the north-west.",
+              "condition": {
+                "type": "carry",
+                "from": "feeding4",
+                "to": "reactor1"
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "ember-millrace",
+              "privateText": "Hold Millrace Junction for one round while the heat reaches you.",
+              "tell": "The flyer settles in the north-west and does not leave.",
+              "condition": {
+                "type": "hold",
+                "site": "town0",
+                "rounds": 1
+              }
+            }
+          }
+        ]
+      },
+      "reward": {
+        "type": "upgrade",
+        "attack": {
+          "lever": "upgradeAttack"
+        },
+        "health": {
+          "lever": "upgradeHealth"
+        }
+      }
+    },
+    {
+      "id": "flyer-wind",
+      "seat": "flyer",
+      "title": "Wires in the Wind",
+      "privateIntro": "The telegraph wires once sang to your kind. Mend the song from the marsh to the western hills, then sit and listen.",
+      "plan": {
+        "type": "sequence",
+        "plans": [
+          {
+            "type": "step",
+            "step": {
+              "id": "wind-fen",
+              "privateText": "Go to Amber Fen Halt and pull its wire from the mud.",
+              "tell": "The flyer heads west and drops to the northern marsh.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "feeding4"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "wind-millrace",
+              "privateText": "Go to Millrace Junction and stretch the wire tight.",
+              "tell": "The flyer lands beside old track in the north-west.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "town0"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "wind-box",
+              "privateText": "Hold Wind Signal Box for two rounds while the wires sing.",
+              "tell": "The flyer settles in the west and does not leave.",
+              "condition": {
+                "type": "hold",
+                "site": "shrine3",
+                "rounds": 2
+              }
+            }
+          }
+        ]
+      },
+      "reward": {
+        "type": "upgrade",
+        "attack": {
+          "lever": "upgradeAttack"
+        },
+        "health": {
+          "lever": "upgradeHealth"
+        }
+      }
+    },
+    {
+      "id": "burrower-glass",
+      "seat": "burrower",
+      "title": "The Glass Engine",
+      "privateIntro": "Lightning turned one engine to glass on the western shore. Open its road, crack its shell, and sleep on ground that still holds the charge.",
+      "plan": {
+        "type": "sequence",
+        "plans": [
+          {
+            "type": "step",
+            "step": {
+              "id": "glass-reed",
+              "privateText": "Go to Reed Signal Box and dig out the buried points.",
+              "tell": "The digger moves west from its den.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "shrine2"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "glass-engine",
+              "privateText": "Go to the Glass Engine and crack its shell.",
+              "tell": "The digger surfaces close to the western shore.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "relic0"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "glass-gannet",
+              "privateText": "Hold Gannet Field for two rounds and soak up the charge.",
+              "tell": "The digger stops in the west and the soil around it trembles.",
+              "condition": {
+                "type": "hold",
+                "site": "base2",
+                "rounds": 2
+              }
+            }
+          }
+        ]
+      },
+      "reward": {
+        "type": "upgrade",
+        "attack": {
+          "lever": "upgradeAttack"
+        },
+        "health": {
+          "lever": "upgradeHealth"
+        }
+      }
+    },
+    {
+      "id": "burrower-salt",
+      "seat": "burrower",
+      "title": "Salt for the Bridge",
+      "privateIntro": "Low Bridge fell first, and your brood was under it. Bring salt to the place and guard it until they stir.",
+      "plan": {
+        "type": "sequence",
+        "plans": [
+          {
+            "type": "step",
+            "step": {
+              "id": "salt-cinder",
+              "privateText": "Go to Cinder Boilerhouse and warm your hide.",
+              "tell": "The digger moves west from its den.",
+              "condition": {
+                "type": "reach",
+                "sites": {
+                  "ids": [
+                    "reactor3"
+                  ]
+                },
+                "count": 1
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "salt-load",
+              "privateText": "Take salt from Brine Sidings and carry it to Low Bridge.",
+              "tell": "The digger feeds at the south-west pools, then moves off slowly.",
+              "condition": {
+                "type": "carry",
+                "from": "feeding3",
+                "to": "town3"
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "salt-guard",
+              "privateText": "Hold Low Bridge for two rounds while the brood stirs.",
+              "tell": "The digger stops in the west and the soil around it trembles.",
+              "condition": {
+                "type": "hold",
+                "site": "town3",
+                "rounds": 2
+              }
+            }
+          }
+        ]
+      },
+      "reward": {
+        "type": "upgrade",
+        "attack": {
+          "lever": "upgradeAttack"
+        },
+        "health": {
+          "lever": "upgradeHealth"
+        }
+      }
+    },
+    {
+      "id": "burrower-ash",
+      "seat": "burrower",
+      "title": "Brine and Ash",
+      "privateIntro": "Your armour has gone soft in the dark. Pickle it in brine, let the shore wind dry it, then bake it hard in old ash.",
+      "plan": {
+        "type": "sequence",
+        "plans": [
+          {
+            "type": "step",
+            "step": {
+              "id": "ash-brine",
+              "privateText": "Go to Brine Sidings and roll in the pools.",
+              "tell": "The digger moves west and feeds at the south-west pools.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "feeding3"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "ash-shore",
+              "privateText": "Hold the ground at the Glass Engine for one round and let the wind dry you.",
+              "tell": "The digger surfaces close to the western shore.",
+              "condition": {
+                "type": "hold",
+                "site": "relic0",
+                "rounds": 1
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "ash-cinder",
+              "privateText": "Go to Cinder Boilerhouse and bury yourself in hot ash.",
+              "tell": "The digger turns inland and digs beside an old railway building.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "reactor3"
+                  ]
+                },
+                "count": 1,
+                "cost": 3
+              }
+            }
+          }
+        ]
+      },
+      "reward": {
+        "type": "upgrade",
+        "attack": {
+          "lever": "upgradeAttack"
+        },
+        "health": {
+          "lever": "upgradeHealth"
+        }
+      }
+    },
+    {
+      "id": "humans-railgun",
+      "seat": "humans",
+      "title": "The Gannet Rail Gun",
+      "privateIntro": "Engineers at Gannet Field have laid a mile of salvaged track as a gun barrel. They need three hide samples to shape the shell. Keep the field standing.",
+      "plan": {
+        "type": "sequence",
+        "plans": [
+          {
+            "type": "step",
+            "step": {
+              "id": "railgun-far",
+              "privateText": "Collect two samples from a safe distance and bring them home.",
+              "tell": "Squads shadow the giant from a distance, then turn back to base.",
+              "condition": {
+                "type": "sample",
+                "method": "standoff",
+                "count": 2
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "railgun-near",
+              "privateText": "Collect one sample at close range and bring it home.",
+              "tell": "A squad runs right up to the giant, then turns back to base.",
+              "condition": {
+                "type": "sample",
+                "method": "close",
+                "count": 1
+              }
+            }
+          }
+        ]
+      },
+      "reward": {
+        "type": "weapon",
+        "site": "base2",
+        "damage": {
+          "lever": "weaponDamage"
+        },
+        "range": 30
+      }
+    },
+    {
+      "id": "humans-torpedo",
+      "seat": "humans",
+      "title": "The Tern Torpedo",
+      "privateIntro": "Camp Tern has an old boiler packed with explosive and fitted with wings. Three hide samples will teach it where to strike. Keep the camp standing.",
+      "plan": {
+        "type": "sequence",
+        "plans": [
+          {
+            "type": "step",
+            "step": {
+              "id": "torpedo-near",
+              "privateText": "Collect two samples at close range and bring them home.",
+              "tell": "Squads run right up to the giant, then turn back to base.",
+              "condition": {
+                "type": "sample",
+                "method": "close",
+                "count": 2
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "torpedo-far",
+              "privateText": "Collect one sample from a safe distance and bring it home.",
+              "tell": "A squad shadows the giant from a distance, then turns back to base.",
+              "condition": {
+                "type": "sample",
+                "method": "standoff",
+                "count": 1
+              }
+            }
+          }
+        ]
+      },
+      "reward": {
+        "type": "weapon",
+        "site": "base1",
+        "damage": {
+          "lever": "weaponDamage"
+        },
+        "range": 30
+      }
+    },
+    {
+      "id": "humans-evacuation",
+      "seat": "humans",
+      "title": "The Last Train Out",
+      "privateIntro": "There is no weapon. There is one working train and a city to empty. Act as if you are building something terrible, and keep enough wards standing to load the carriages.",
+      "plan": {
+        "type": "sequence",
+        "plans": [
+          {
+            "type": "step",
+            "step": {
+              "id": "evacuation-far",
+              "privateText": "Collect two samples from a safe distance and bring them home. Let the giant see you do it.",
+              "tell": "Squads shadow the giant from a distance, then turn back to base.",
+              "condition": {
+                "type": "sample",
+                "method": "standoff",
+                "count": 2
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "evacuation-near",
+              "privateText": "Collect one sample at close range and bring it home.",
+              "tell": "A squad runs right up to the giant, then turns back to base.",
+              "condition": {
+                "type": "sample",
+                "method": "close",
+                "count": 1
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "evacuation-wards",
+              "privateText": "Keep at least ten wards of the capital standing.",
+              "tell": "Squads gather between the giant and the capital.",
+              "condition": {
+                "type": "protect",
+                "sites": {
+                  "kind": "district"
+                },
+                "count": 10
+              }
+            }
+          }
+        ]
+      },
+      "reward": {
+        "type": "none"
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "first-whistle",
+      "title": "A Whistle Under Water",
+      "after": [],
+      "trigger": {
+        "type": "round",
+        "round": 3
+      },
+      "effects": [
+        {
+          "type": "announce",
+          "text": "A steam whistle sounds beneath the sea. Every creature on the coast turns its head. Every radio repeats the note.",
+          "to": "all"
+        },
+        {
+          "type": "bonus",
+          "seat": "titan",
+          "bonus": "scout",
+          "uses": 1
+        },
+        {
+          "type": "bonus",
+          "seat": "humans",
+          "bonus": "scout",
+          "uses": 1
+        }
+      ]
+    },
+    {
+      "id": "wards-fall",
+      "title": "The Reserve Is Called",
+      "after": [],
+      "trigger": {
+        "type": "sitesDestroyed",
+        "sites": {
+          "kind": "district"
+        },
+        "count": 3
+      },
+      "effects": [
+        {
+          "type": "announce",
+          "text": "Three wards are gone. Camp Tern sends its reserve tanks down the old embankment.",
+          "to": "all"
+        },
+        {
+          "type": "spawn",
+          "kind": "tank",
+          "at": "base1",
+          "count": 1,
+          "seat": "humans"
+        }
+      ]
+    },
+    {
+      "id": "hide-splits",
+      "title": "The Carriages Split",
+      "after": [],
+      "trigger": {
+        "type": "healthBelow",
+        "seat": "titan",
+        "percent": 50
+      },
+      "effects": [
+        {
+          "type": "announce",
+          "text": "Rusted carriages tear loose from Orrumgast's back. Black water pours out. The giant strikes harder in its pain.",
+          "to": "all"
+        },
+        {
+          "type": "shift",
+          "lever": "titanAttack",
+          "by": 1
+        }
+      ]
+    },
+    {
+      "id": "tide-drops",
+      "title": "The Tide Drops",
+      "after": [
+        "first-whistle"
+      ],
+      "trigger": {
+        "type": "round",
+        "round": 8
+      },
+      "effects": [
+        {
+          "type": "announce",
+          "text": "The sea draws back and bare rails shine in the mud. Gannet Field puts another aircraft in the air to map them.",
+          "to": "all"
+        },
+        {
+          "type": "spawn",
+          "kind": "aircraft",
+          "at": "base2",
+          "count": 1,
+          "seat": "humans"
+        }
+      ]
+    },
+    {
+      "id": "timetable",
+      "title": "The Old Timetable",
+      "after": [
+        "tide-drops"
+      ],
+      "trigger": {
+        "type": "eventFired",
+        "event": "tide-drops",
+        "delay": 3
+      },
+      "effects": [
+        {
+          "type": "announce",
+          "text": "Station clocks start again across the coast. They all show the minute the line drowned. Both wild allies grow restless and search the horizon.",
+          "to": "all"
+        },
+        {
+          "type": "bonus",
+          "seat": "flyer",
+          "bonus": "scout",
+          "uses": 1
+        },
+        {
+          "type": "bonus",
+          "seat": "burrower",
+          "bonus": "scout",
+          "uses": 1
+        }
+      ]
+    }
+  ],
+  "deals": [
+    {
+      "id": "deal0",
+      "weight": 1,
+      "paths": {
+        "titan": "titan-boilers",
+        "humans": "humans-evacuation",
+        "flyer": "flyer-lamps",
+        "burrower": "burrower-salt"
+      },
+      "events": []
+    },
+    {
+      "id": "deal1",
+      "weight": 1,
+      "paths": {
+        "titan": "titan-signals",
+        "humans": "humans-railgun",
+        "flyer": "flyer-ember",
+        "burrower": "burrower-glass"
+      },
+      "events": []
+    },
+    {
+      "id": "deal2",
+      "weight": 1,
+      "paths": {
+        "titan": "titan-freight",
+        "humans": "humans-torpedo",
+        "flyer": "flyer-wind",
+        "burrower": "burrower-ash"
+      },
+      "events": []
+    },
+    {
+      "id": "deal3",
+      "weight": 1,
+      "paths": {
+        "titan": "titan-signals",
+        "humans": "humans-evacuation",
+        "flyer": "flyer-wind",
+        "burrower": "burrower-ash"
+      },
+      "events": []
+    },
+    {
+      "id": "deal4",
+      "weight": 1,
+      "paths": {
+        "titan": "titan-freight",
+        "humans": "humans-torpedo",
+        "flyer": "flyer-ember",
+        "burrower": "burrower-salt"
+      },
+      "events": []
+    },
+    {
+      "id": "deal5",
+      "weight": 1,
+      "paths": {
+        "titan": "titan-boilers",
+        "humans": "humans-railgun",
+        "flyer": "flyer-wind",
+        "burrower": "burrower-glass"
+      },
+      "events": []
+    },
+    {
+      "id": "deal6",
+      "weight": 1,
+      "paths": {
+        "titan": "titan-freight",
+        "humans": "humans-railgun",
+        "flyer": "flyer-lamps",
+        "burrower": "burrower-ash"
+      },
+      "events": []
+    },
+    {
+      "id": "deal7",
+      "weight": 1,
+      "paths": {
+        "titan": "titan-signals",
+        "humans": "humans-torpedo",
+        "flyer": "flyer-lamps",
+        "burrower": "burrower-glass"
+      },
+      "events": []
+    },
+    {
+      "id": "deal8",
+      "weight": 1,
+      "paths": {
+        "titan": "titan-boilers",
+        "humans": "humans-evacuation",
+        "flyer": "flyer-ember",
+        "burrower": "burrower-ash"
+      },
+      "events": []
+    }
+  ],
+  "levers": {
+    "roundLimit": 16,
+    "titanActions": 6,
+    "allyActions": 6,
+    "titanHealth": 30,
+    "allyHealth": 12,
+    "titanAttack": 5,
+    "allyAttack": 2,
+    "upgradeAttack": 2,
+    "upgradeHealth": 6,
+    "weaponDamage": 14,
+    "launcherHealth": 3,
+    "samplesNeeded": 3,
+    "barrages": 4,
+    "titanSight": 4,
+    "allySight": 4,
+    "squadsPerRound": 1,
+    "squadCap": 6,
+    "breathCooldown": 3,
+    "sampleBonusUses": 1
+  },
+  "art": {
+    "palette": {
+      "land": "#6f7f5c",
+      "sea": "#1f4a57",
+      "city": "#b9a88c",
+      "titan": "#c4472b",
+      "humans": "#f0c95a",
+      "sites": "#8fd0c4"
+    },
+    "monsters": {
+      "titan": {
+        "name": "Orrumgast",
+        "silhouette": "A stooped, four-legged hulk with a long flat head. Rusted carriages are fused along its spine like plates, and weed hangs from its jaw."
+      },
+      "flyer": {
+        "name": "Vessarine",
+        "silhouette": "A thin, heron-legged glider with four narrow wings. A forked tail trails behind it like loose telegraph wire."
+      },
+      "burrower": {
+        "name": "Dolmokh",
+        "silhouette": "A low, broad digger with a blunt shovel snout. Six short legs sit under a ridged back the colour of wet ballast."
+      }
+    }
+  },
+  "source": "model"
+}

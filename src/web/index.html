@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Salt Meridian · Tactical Table</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <!-- Full-bleed 3D Tabletop Diorama -->
+      <div id="viewport" class="viewport"></div>
+
+      <!-- Floating Top-Left Command Pill -->
+      <header class="hud-topleft glass">
+        <div class="brand">
+          <span class="brand-tag">Salt Meridian</span>
+          <h1 id="scenario-title">Salt Causeway</h1>
+        </div>
+        <div class="pill-row">
+          <span class="pill" id="round-pill">ROUND 1 / 16</span>
+          <span class="pill seat-pill" id="seat-pill">HUMANS</span>
+          <button id="btn-fit" class="btn-ghost" title="Fit entire 32x24 theater (O)">Overview [O]</button>
+          <button id="btn-focus" class="btn-ghost" title="Focus selected unit (F)">Focus [F]</button>
+          <button id="btn-panels" class="btn-ghost" aria-pressed="false"
+            title="Fold the roster to icons and hide map panels">Fold [H]</button>
+          <button id="btn-mute" class="btn-ghost" aria-pressed="false"
+            title="Mute all sound and music (U)">Sound [U]</button>
+          <button id="btn-music" class="btn-ghost" aria-pressed="false"
+            title="Toggle Japanese background music (N)">Music [N]</button>
+          <button id="btn-help" class="btn-ghost" title="Keyboard shortcuts (?)">Keys [?]</button>
+        </div>
+      </header>
+
+      <nav id="hud-roster" aria-label="Your forces"></nav>
+
+      <!-- Floating Top-Right Intel & Directive Drawer -->
+      <aside class="hud-topright glass" id="intel-drawer">
+        <div class="drawer-section">
+          <div class="card-label">Private objective</div>
+          <h2 id="path-title">—</h2>
+          <p id="path-intro" class="muted">—</p>
+          <div id="intel-status" class="muted"></div>
+          <ul id="steps-list" class="steps-list"></ul>
+        </div>
+        <div class="drawer-section">
+          <div class="card-label">Field reports</div>
+          <ul id="sightings-list" class="sightings-list"></ul>
+        </div>
+      </aside>
+
+      <!-- Floating Bottom-Left Minimap + Live Hex Inspector -->
+      <div class="hud-bottomleft">
+        <div id="hex-inspector" class="inspector glass">
+          <div class="card-label">Terrain</div>
+          <div id="inspector-body" class="inspector-body">
+            Hover any tile to inspect terrain, sites, or units.
+          </div>
+        </div>
+        <div class="minimap-wrap glass">
+          <div class="card-label">Overview</div>
+          <canvas id="minimap" width="224" height="148"></canvas>
+        </div>
+      </div>
+
+      <!-- Floating Bottom-Center Unit & Tactical Action Dock -->
+      <div class="hud-bottomcenter glass">
+        <div class="dock-unit">
+          <button id="btn-next-unit" class="btn-ghost" title="Cycle ready units (Tab)">Next [Tab]</button>
+          <div id="unit-info" class="unit-info" aria-live="polite">Select a unit on the table</div>
+        </div>
+        <div id="action-bar" class="action-bar"></div>
+        <button id="btn-end-turn" class="btn-primary" title="End Turn (Shift+Enter)">End Turn [⇧↵]</button>
+      </div>
+
+      <div id="end-turn-banner" class="controls-hint hidden">
+        Orders remain. Press Shift + Enter again to end your turn, or Esc to cancel.
+      </div>
+      <div id="controls-hint" class="controls-hint" role="tooltip"></div>
+
+      <!-- Strict Privacy Pass-the-Device Curtain -->
+      <div id="curtain" class="overlay hidden">
+        <div class="modal">
+          <div class="card-label">Private orders</div>
+          <h2 id="curtain-seat">Pass to Humans</h2>
+          <p id="curtain-round" class="muted">Round 1 · Previous seat's intelligence has been cleared.</p>
+          <button id="btn-reveal" class="btn-primary btn-lg">Reveal Turn [Space]</button>
+        </div>
+      </div>
+
+      <!-- Keyboard Shortcuts Help Overlay -->
+      <div id="help-modal" class="overlay hidden">
+        <div class="modal">
+          <div class="card-label">Field guide</div>
+          <h2>Field controls</h2>
+          <ul id="orders-help"></ul>
+          <p class="muted">Visible threats <span class="threat-now">◆ Red</span> in range now
+            <span class="threat-next">◆ Amber</span> after a move</p>
+          <div class="seat-toggles">
+            <div class="seat-row"><span>Fold or restore panels</span><span>H</span></div>
+            <div class="seat-row"><span>Move tile cursor</span><span>Arrow keys</span></div>
+            <div class="seat-row"><span>Cycle valid targets</span><span>[ / ]</span></div>
+            <div class="seat-row"><span>Confirm / Act on cursor</span><span>Enter</span></div>
+            <div class="seat-row"><span>Next / Prev ready unit</span><span>Tab / Shift+Tab</span></div>
+            <div class="seat-row"><span>Pan / Focus / Overview</span><span>WASD / F / O</span></div>
+            <div class="seat-row"><span>Move / Attack / Surge / Site</span><span>1 / 2 / 3 / 4–7</span></div>
+            <div class="seat-row"><span>Barrage / Merge / Transfer / Mark / Stance</span><span>B / G / T / M / X</span></div>
+            <div class="seat-row"><span>Scout / Target Bonus</span><span>V / C</span></div>
+            <div class="seat-row"><span>End Turn / Reveal Turn</span><span>Shift+Enter / Space</span></div>
+            <div class="seat-row"><span>Mute sound / Toggle music</span><span>U / N</span></div>
+            <div class="seat-row"><span>Cancel mode / Close help</span><span>Esc / ?</span></div>
+          </div>
+          <button id="btn-close-help" class="btn-primary btn-lg">Close [Esc]</button>
+        </div>
+      </div>
+
+      <!-- Match Setup Modal -->
+      <div id="setup-modal" class="overlay hidden">
+        <div class="modal">
+          <svg class="insignia" viewBox="0 0 60 60" fill="none" stroke="currentColor" aria-hidden="true">
+            <circle cx="30" cy="30" r="24" />
+            <circle cx="30" cy="30" r="19" stroke-dasharray="1 3" />
+            <path d="M30 0v11m0 38v11M0 30h11m38 0h11M30 12l5 18-5 18-5-18z" />
+            <path d="M30 12l5 18H25Z" fill="currentColor" />
+          </svg>
+          <div class="card-label">Tactical table &nbsp; / &nbsp; Hot seat</div>
+          <h2>Salt Meridian</h2>
+          <p class="muted">
+            One Titan against three allied forces. Pass the screen between turns to keep your orders secret.
+          </p>
+          <div class="scenario-picker">
+            <label for="scenario-preset" class="muted">Scenario</label>
+            <select id="scenario-preset" class="btn-ghost">
+              <option value="formations">Quiet Shelf (Formations)</option>
+              <option value="last-watch">The Last Watch (Formations)</option>
+              <option value="first">Salt Causeway (Assembled)</option>
+              <option value="drowned-line">The Drowned Line (Model)</option>
+              <option value="eleventh-bell">The Eleventh Bell (Model Remix)</option>
+            </select>
+            <label for="scenario-file" class="muted">Load a scenario file</label>
+            <input id="scenario-file" type="file" accept=".json,application/json" />
+            <div id="scenario-status" class="muted">Validated: Quiet Shelf</div>
+          </div>
+          <div id="seat-toggles" class="seat-toggles"></div>
+          <button id="btn-start" class="btn-primary btn-lg">Begin match &nbsp; →</button>
+        </div>
+      </div>
+
+      <!-- Game Over Modal -->
+      <div id="gameover-modal" class="overlay hidden">
+        <div class="modal">
+          <div class="card-label">OPERATION CONCLUDED</div>
+          <h2 id="gameover-title">—</h2>
+          <p id="gameover-detail" class="muted">—</p>
+          <button id="btn-restart" class="btn-primary btn-lg">New Match</button>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

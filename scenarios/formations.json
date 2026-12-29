@@ -1,0 +1,2926 @@
+{
+  "version": 1,
+  "formations": true,
+  "id": "assembled-1",
+  "title": "Quiet Shelf",
+  "intro": "For a month the fishing boats have come home early and will not say why. Now the towns are emptying, the shrines are lit, and the radar shows three shapes where there should be none.",
+  "map": {
+    "width": 32,
+    "height": 24,
+    "base": "plains",
+    "tiles": [
+      {
+        "q": 0,
+        "r": 0,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 1,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 2,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 3,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 4,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 5,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 6,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 7,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 8,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 9,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 10,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 11,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 12,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 13,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 14,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 15,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 16,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 17,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 18,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 19,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 20,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 21,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 22,
+        "terrain": "sea"
+      },
+      {
+        "q": 0,
+        "r": 23,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 0,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 1,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 2,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 3,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 4,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 5,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 6,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 7,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 8,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 9,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 10,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 11,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 12,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 13,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 14,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 15,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 16,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 17,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 18,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 19,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 20,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 21,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 22,
+        "terrain": "sea"
+      },
+      {
+        "q": 1,
+        "r": 23,
+        "terrain": "sea"
+      },
+      {
+        "q": 2,
+        "r": -1,
+        "terrain": "sea"
+      },
+      {
+        "q": 2,
+        "r": 0,
+        "terrain": "sea"
+      },
+      {
+        "q": 2,
+        "r": 1,
+        "terrain": "sea"
+      },
+      {
+        "q": 2,
+        "r": 2,
+        "terrain": "sea"
+      },
+      {
+        "q": 2,
+        "r": 3,
+        "terrain": "sea"
+      },
+      {
+        "q": 2,
+        "r": 4,
+        "terrain": "sea"
+      },
+      {
+        "q": 2,
+        "r": 5,
+        "terrain": "sea"
+      },
+      {
+        "q": 2,
+        "r": 6,
+        "terrain": "sea"
+      },
+      {
+        "q": 2,
+        "r": 16,
+        "terrain": "sea"
+      },
+      {
+        "q": 2,
+        "r": 17,
+        "terrain": "sea"
+      },
+      {
+        "q": 2,
+        "r": 18,
+        "terrain": "sea"
+      },
+      {
+        "q": 2,
+        "r": 19,
+        "terrain": "sea"
+      },
+      {
+        "q": 2,
+        "r": 20,
+        "terrain": "sea"
+      },
+      {
+        "q": 2,
+        "r": 21,
+        "terrain": "sea"
+      },
+      {
+        "q": 2,
+        "r": 22,
+        "terrain": "sea"
+      },
+      {
+        "q": 3,
+        "r": -1,
+        "terrain": "sea"
+      },
+      {
+        "q": 3,
+        "r": 0,
+        "terrain": "sea"
+      },
+      {
+        "q": 3,
+        "r": 1,
+        "terrain": "sea"
+      },
+      {
+        "q": 3,
+        "r": 20,
+        "terrain": "sea"
+      },
+      {
+        "q": 3,
+        "r": 21,
+        "terrain": "sea"
+      },
+      {
+        "q": 3,
+        "r": 22,
+        "terrain": "sea"
+      },
+      {
+        "q": 4,
+        "r": -2,
+        "terrain": "sea"
+      },
+      {
+        "q": 4,
+        "r": -1,
+        "terrain": "sea"
+      },
+      {
+        "q": 4,
+        "r": 4,
+        "terrain": "mountain"
+      },
+      {
+        "q": 4,
+        "r": 5,
+        "terrain": "mountain"
+      },
+      {
+        "q": 4,
+        "r": 14,
+        "terrain": "mountain"
+      },
+      {
+        "q": 4,
+        "r": 15,
+        "terrain": "mountain"
+      },
+      {
+        "q": 4,
+        "r": 16,
+        "terrain": "mountain"
+      },
+      {
+        "q": 4,
+        "r": 19,
+        "terrain": "sea"
+      },
+      {
+        "q": 4,
+        "r": 20,
+        "terrain": "sea"
+      },
+      {
+        "q": 4,
+        "r": 21,
+        "terrain": "sea"
+      },
+      {
+        "q": 5,
+        "r": -2,
+        "terrain": "sea"
+      },
+      {
+        "q": 5,
+        "r": -1,
+        "terrain": "sea"
+      },
+      {
+        "q": 5,
+        "r": 4,
+        "terrain": "mountain"
+      },
+      {
+        "q": 5,
+        "r": 14,
+        "terrain": "mountain"
+      },
+      {
+        "q": 5,
+        "r": 15,
+        "terrain": "mountain"
+      },
+      {
+        "q": 5,
+        "r": 16,
+        "terrain": "mountain"
+      },
+      {
+        "q": 5,
+        "r": 17,
+        "terrain": "mountain"
+      },
+      {
+        "q": 5,
+        "r": 20,
+        "terrain": "sea"
+      },
+      {
+        "q": 5,
+        "r": 21,
+        "terrain": "sea"
+      },
+      {
+        "q": 6,
+        "r": -3,
+        "terrain": "sea"
+      },
+      {
+        "q": 6,
+        "r": 13,
+        "terrain": "mountain"
+      },
+      {
+        "q": 6,
+        "r": 14,
+        "terrain": "mountain"
+      },
+      {
+        "q": 6,
+        "r": 15,
+        "terrain": "mountain"
+      },
+      {
+        "q": 6,
+        "r": 16,
+        "terrain": "mountain"
+      },
+      {
+        "q": 6,
+        "r": 19,
+        "terrain": "sea"
+      },
+      {
+        "q": 6,
+        "r": 20,
+        "terrain": "sea"
+      },
+      {
+        "q": 7,
+        "r": -3,
+        "terrain": "sea"
+      },
+      {
+        "q": 7,
+        "r": -2,
+        "terrain": "sea"
+      },
+      {
+        "q": 7,
+        "r": 13,
+        "terrain": "mountain"
+      },
+      {
+        "q": 7,
+        "r": 14,
+        "terrain": "mountain"
+      },
+      {
+        "q": 7,
+        "r": 15,
+        "terrain": "mountain"
+      },
+      {
+        "q": 7,
+        "r": 19,
+        "terrain": "sea"
+      },
+      {
+        "q": 7,
+        "r": 20,
+        "terrain": "sea"
+      },
+      {
+        "q": 8,
+        "r": -4,
+        "terrain": "sea"
+      },
+      {
+        "q": 8,
+        "r": -3,
+        "terrain": "sea"
+      },
+      {
+        "q": 8,
+        "r": 11,
+        "terrain": "mountain"
+      },
+      {
+        "q": 8,
+        "r": 12,
+        "terrain": "mountain"
+      },
+      {
+        "q": 8,
+        "r": 13,
+        "terrain": "mountain"
+      },
+      {
+        "q": 8,
+        "r": 14,
+        "terrain": "mountain"
+      },
+      {
+        "q": 8,
+        "r": 18,
+        "terrain": "sea"
+      },
+      {
+        "q": 8,
+        "r": 19,
+        "terrain": "sea"
+      },
+      {
+        "q": 9,
+        "r": -4,
+        "terrain": "sea"
+      },
+      {
+        "q": 9,
+        "r": -3,
+        "terrain": "sea"
+      },
+      {
+        "q": 9,
+        "r": 11,
+        "terrain": "mountain"
+      },
+      {
+        "q": 9,
+        "r": 12,
+        "terrain": "mountain"
+      },
+      {
+        "q": 9,
+        "r": 13,
+        "terrain": "mountain"
+      },
+      {
+        "q": 9,
+        "r": 14,
+        "terrain": "mountain"
+      },
+      {
+        "q": 9,
+        "r": 19,
+        "terrain": "sea"
+      },
+      {
+        "q": 10,
+        "r": -5,
+        "terrain": "sea"
+      },
+      {
+        "q": 10,
+        "r": -4,
+        "terrain": "sea"
+      },
+      {
+        "q": 10,
+        "r": -3,
+        "terrain": "sea"
+      },
+      {
+        "q": 10,
+        "r": 10,
+        "terrain": "mountain"
+      },
+      {
+        "q": 10,
+        "r": 11,
+        "terrain": "mountain"
+      },
+      {
+        "q": 10,
+        "r": 12,
+        "terrain": "mountain"
+      },
+      {
+        "q": 10,
+        "r": 13,
+        "terrain": "mountain"
+      },
+      {
+        "q": 10,
+        "r": 18,
+        "terrain": "sea"
+      },
+      {
+        "q": 11,
+        "r": -5,
+        "terrain": "sea"
+      },
+      {
+        "q": 11,
+        "r": -4,
+        "terrain": "sea"
+      },
+      {
+        "q": 11,
+        "r": -3,
+        "terrain": "sea"
+      },
+      {
+        "q": 11,
+        "r": 10,
+        "terrain": "mountain"
+      },
+      {
+        "q": 11,
+        "r": 11,
+        "terrain": "mountain"
+      },
+      {
+        "q": 11,
+        "r": 12,
+        "terrain": "mountain"
+      },
+      {
+        "q": 11,
+        "r": 18,
+        "terrain": "sea"
+      },
+      {
+        "q": 12,
+        "r": -6,
+        "terrain": "sea"
+      },
+      {
+        "q": 12,
+        "r": -5,
+        "terrain": "sea"
+      },
+      {
+        "q": 12,
+        "r": -4,
+        "terrain": "sea"
+      },
+      {
+        "q": 12,
+        "r": 17,
+        "terrain": "sea"
+      },
+      {
+        "q": 13,
+        "r": -6,
+        "terrain": "sea"
+      },
+      {
+        "q": 13,
+        "r": -5,
+        "terrain": "sea"
+      },
+      {
+        "q": 13,
+        "r": -4,
+        "terrain": "sea"
+      },
+      {
+        "q": 13,
+        "r": -3,
+        "terrain": "sea"
+      },
+      {
+        "q": 13,
+        "r": 17,
+        "terrain": "sea"
+      },
+      {
+        "q": 14,
+        "r": -7,
+        "terrain": "sea"
+      },
+      {
+        "q": 14,
+        "r": -6,
+        "terrain": "sea"
+      },
+      {
+        "q": 14,
+        "r": -5,
+        "terrain": "sea"
+      },
+      {
+        "q": 14,
+        "r": 16,
+        "terrain": "sea"
+      },
+      {
+        "q": 15,
+        "r": -7,
+        "terrain": "sea"
+      },
+      {
+        "q": 15,
+        "r": -6,
+        "terrain": "sea"
+      },
+      {
+        "q": 15,
+        "r": -5,
+        "terrain": "sea"
+      },
+      {
+        "q": 15,
+        "r": 16,
+        "terrain": "sea"
+      },
+      {
+        "q": 16,
+        "r": -8,
+        "terrain": "sea"
+      },
+      {
+        "q": 16,
+        "r": -7,
+        "terrain": "sea"
+      },
+      {
+        "q": 16,
+        "r": -6,
+        "terrain": "sea"
+      },
+      {
+        "q": 16,
+        "r": 15,
+        "terrain": "sea"
+      },
+      {
+        "q": 17,
+        "r": -8,
+        "terrain": "sea"
+      },
+      {
+        "q": 17,
+        "r": -7,
+        "terrain": "sea"
+      },
+      {
+        "q": 17,
+        "r": 15,
+        "terrain": "sea"
+      },
+      {
+        "q": 18,
+        "r": -9,
+        "terrain": "sea"
+      },
+      {
+        "q": 18,
+        "r": 14,
+        "terrain": "sea"
+      },
+      {
+        "q": 19,
+        "r": -9,
+        "terrain": "sea"
+      },
+      {
+        "q": 19,
+        "r": 11,
+        "terrain": "mountain"
+      },
+      {
+        "q": 19,
+        "r": 12,
+        "terrain": "mountain"
+      },
+      {
+        "q": 19,
+        "r": 14,
+        "terrain": "sea"
+      },
+      {
+        "q": 20,
+        "r": -10,
+        "terrain": "sea"
+      },
+      {
+        "q": 20,
+        "r": 10,
+        "terrain": "mountain"
+      },
+      {
+        "q": 20,
+        "r": 11,
+        "terrain": "mountain"
+      },
+      {
+        "q": 20,
+        "r": 12,
+        "terrain": "mountain"
+      },
+      {
+        "q": 20,
+        "r": 13,
+        "terrain": "sea"
+      },
+      {
+        "q": 21,
+        "r": -10,
+        "terrain": "sea"
+      },
+      {
+        "q": 21,
+        "r": 11,
+        "terrain": "mountain"
+      },
+      {
+        "q": 21,
+        "r": 13,
+        "terrain": "sea"
+      },
+      {
+        "q": 22,
+        "r": -11,
+        "terrain": "sea"
+      },
+      {
+        "q": 22,
+        "r": 11,
+        "terrain": "sea"
+      },
+      {
+        "q": 22,
+        "r": 12,
+        "terrain": "sea"
+      },
+      {
+        "q": 23,
+        "r": -11,
+        "terrain": "sea"
+      },
+      {
+        "q": 23,
+        "r": 11,
+        "terrain": "sea"
+      },
+      {
+        "q": 23,
+        "r": 12,
+        "terrain": "sea"
+      },
+      {
+        "q": 24,
+        "r": -12,
+        "terrain": "sea"
+      },
+      {
+        "q": 24,
+        "r": 9,
+        "terrain": "sea"
+      },
+      {
+        "q": 24,
+        "r": 10,
+        "terrain": "sea"
+      },
+      {
+        "q": 24,
+        "r": 11,
+        "terrain": "sea"
+      },
+      {
+        "q": 25,
+        "r": -12,
+        "terrain": "sea"
+      },
+      {
+        "q": 25,
+        "r": 9,
+        "terrain": "sea"
+      },
+      {
+        "q": 25,
+        "r": 10,
+        "terrain": "sea"
+      },
+      {
+        "q": 25,
+        "r": 11,
+        "terrain": "sea"
+      },
+      {
+        "q": 26,
+        "r": -13,
+        "terrain": "sea"
+      },
+      {
+        "q": 26,
+        "r": -12,
+        "terrain": "sea"
+      },
+      {
+        "q": 26,
+        "r": 8,
+        "terrain": "sea"
+      },
+      {
+        "q": 26,
+        "r": 9,
+        "terrain": "sea"
+      },
+      {
+        "q": 26,
+        "r": 10,
+        "terrain": "sea"
+      },
+      {
+        "q": 27,
+        "r": -13,
+        "terrain": "sea"
+      },
+      {
+        "q": 27,
+        "r": -12,
+        "terrain": "sea"
+      },
+      {
+        "q": 27,
+        "r": 8,
+        "terrain": "sea"
+      },
+      {
+        "q": 27,
+        "r": 9,
+        "terrain": "sea"
+      },
+      {
+        "q": 27,
+        "r": 10,
+        "terrain": "sea"
+      },
+      {
+        "q": 28,
+        "r": -14,
+        "terrain": "sea"
+      },
+      {
+        "q": 28,
+        "r": -13,
+        "terrain": "sea"
+      },
+      {
+        "q": 28,
+        "r": -12,
+        "terrain": "sea"
+      },
+      {
+        "q": 28,
+        "r": 2,
+        "terrain": "mountain"
+      },
+      {
+        "q": 28,
+        "r": 3,
+        "terrain": "sea"
+      },
+      {
+        "q": 28,
+        "r": 4,
+        "terrain": "sea"
+      },
+      {
+        "q": 28,
+        "r": 5,
+        "terrain": "sea"
+      },
+      {
+        "q": 28,
+        "r": 7,
+        "terrain": "sea"
+      },
+      {
+        "q": 28,
+        "r": 8,
+        "terrain": "sea"
+      },
+      {
+        "q": 28,
+        "r": 9,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": -14,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": -13,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": -12,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": -11,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": -10,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": 0,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": 1,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": 2,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": 3,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": 4,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": 5,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": 6,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": 7,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": 8,
+        "terrain": "sea"
+      },
+      {
+        "q": 29,
+        "r": 9,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -15,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -14,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -13,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -12,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -11,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -10,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -9,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -8,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -7,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -6,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -4,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -3,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -2,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": -1,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": 0,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": 1,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": 2,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": 3,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": 4,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": 5,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": 6,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": 7,
+        "terrain": "sea"
+      },
+      {
+        "q": 30,
+        "r": 8,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -15,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -14,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -13,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -12,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -11,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -10,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -9,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -8,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -7,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -6,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -5,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -4,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -3,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -2,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": -1,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": 0,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": 1,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": 2,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": 3,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": 4,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": 5,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": 6,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": 7,
+        "terrain": "sea"
+      },
+      {
+        "q": 31,
+        "r": 8,
+        "terrain": "sea"
+      },
+      {
+        "q": 7,
+        "r": 8,
+        "terrain": "city"
+      },
+      {
+        "q": 6,
+        "r": 8,
+        "terrain": "city"
+      },
+      {
+        "q": 8,
+        "r": 7,
+        "terrain": "city"
+      },
+      {
+        "q": 7,
+        "r": 9,
+        "terrain": "city"
+      },
+      {
+        "q": 6,
+        "r": 9,
+        "terrain": "city"
+      },
+      {
+        "q": 7,
+        "r": 7,
+        "terrain": "city"
+      },
+      {
+        "q": 8,
+        "r": 8,
+        "terrain": "city"
+      },
+      {
+        "q": 6,
+        "r": 7,
+        "terrain": "city"
+      },
+      {
+        "q": 9,
+        "r": 7,
+        "terrain": "city"
+      },
+      {
+        "q": 8,
+        "r": 6,
+        "terrain": "city"
+      },
+      {
+        "q": 5,
+        "r": 8,
+        "terrain": "city"
+      },
+      {
+        "q": 6,
+        "r": 10,
+        "terrain": "city"
+      },
+      {
+        "q": 5,
+        "r": 9,
+        "terrain": "city"
+      },
+      {
+        "q": 8,
+        "r": 9,
+        "terrain": "city"
+      },
+      {
+        "q": 9,
+        "r": 6,
+        "terrain": "city"
+      },
+      {
+        "q": 5,
+        "r": 10,
+        "terrain": "city"
+      },
+      {
+        "q": 7,
+        "r": 6,
+        "terrain": "city"
+      },
+      {
+        "q": 9,
+        "r": 8,
+        "terrain": "city"
+      },
+      {
+        "q": 7,
+        "r": 10,
+        "terrain": "city"
+      },
+      {
+        "q": 10,
+        "r": 7,
+        "terrain": "city"
+      }
+    ],
+    "sites": [
+      {
+        "id": "district0",
+        "kind": "district",
+        "at": {
+          "q": 7,
+          "r": 8
+        },
+        "name": "Ward 1"
+      },
+      {
+        "id": "district1",
+        "kind": "district",
+        "at": {
+          "q": 6,
+          "r": 8
+        },
+        "name": "Ward 2"
+      },
+      {
+        "id": "district2",
+        "kind": "district",
+        "at": {
+          "q": 8,
+          "r": 7
+        },
+        "name": "Ward 3"
+      },
+      {
+        "id": "district3",
+        "kind": "district",
+        "at": {
+          "q": 7,
+          "r": 9
+        },
+        "name": "Ward 4"
+      },
+      {
+        "id": "district4",
+        "kind": "district",
+        "at": {
+          "q": 6,
+          "r": 9
+        },
+        "name": "Ward 5"
+      },
+      {
+        "id": "district5",
+        "kind": "district",
+        "at": {
+          "q": 7,
+          "r": 7
+        },
+        "name": "Ward 6"
+      },
+      {
+        "id": "district6",
+        "kind": "district",
+        "at": {
+          "q": 8,
+          "r": 8
+        },
+        "name": "Ward 7"
+      },
+      {
+        "id": "district7",
+        "kind": "district",
+        "at": {
+          "q": 6,
+          "r": 7
+        },
+        "name": "Ward 8"
+      },
+      {
+        "id": "district8",
+        "kind": "district",
+        "at": {
+          "q": 9,
+          "r": 7
+        },
+        "name": "Ward 9"
+      },
+      {
+        "id": "district9",
+        "kind": "district",
+        "at": {
+          "q": 8,
+          "r": 6
+        },
+        "name": "Ward 10"
+      },
+      {
+        "id": "district10",
+        "kind": "district",
+        "at": {
+          "q": 5,
+          "r": 8
+        },
+        "name": "Ward 11"
+      },
+      {
+        "id": "district11",
+        "kind": "district",
+        "at": {
+          "q": 6,
+          "r": 10
+        },
+        "name": "Ward 12"
+      },
+      {
+        "id": "district12",
+        "kind": "district",
+        "at": {
+          "q": 5,
+          "r": 9
+        },
+        "name": "Ward 13"
+      },
+      {
+        "id": "district13",
+        "kind": "district",
+        "at": {
+          "q": 8,
+          "r": 9
+        },
+        "name": "Ward 14"
+      },
+      {
+        "id": "district14",
+        "kind": "district",
+        "at": {
+          "q": 9,
+          "r": 6
+        },
+        "name": "Ward 15"
+      },
+      {
+        "id": "district15",
+        "kind": "district",
+        "at": {
+          "q": 5,
+          "r": 10
+        },
+        "name": "Ward 16"
+      },
+      {
+        "id": "district16",
+        "kind": "district",
+        "at": {
+          "q": 7,
+          "r": 6
+        },
+        "name": "Ward 17"
+      },
+      {
+        "id": "district17",
+        "kind": "district",
+        "at": {
+          "q": 9,
+          "r": 8
+        },
+        "name": "Ward 18"
+      },
+      {
+        "id": "district18",
+        "kind": "district",
+        "at": {
+          "q": 7,
+          "r": 10
+        },
+        "name": "Ward 19"
+      },
+      {
+        "id": "district19",
+        "kind": "district",
+        "at": {
+          "q": 10,
+          "r": 7
+        },
+        "name": "Ward 20"
+      },
+      {
+        "id": "town3",
+        "kind": "town",
+        "at": {
+          "q": 30,
+          "r": -5
+        },
+        "name": "Nine Wells"
+      },
+      {
+        "id": "relic0",
+        "kind": "relic",
+        "at": {
+          "q": 24,
+          "r": 0
+        },
+        "name": "The Tide Vault"
+      },
+      {
+        "id": "lair1",
+        "kind": "lair",
+        "at": {
+          "q": 26,
+          "r": -9
+        },
+        "name": "The High Roost"
+      },
+      {
+        "id": "shrine1",
+        "kind": "shrine",
+        "at": {
+          "q": 20,
+          "r": -1
+        },
+        "name": "Bell Shrine"
+      },
+      {
+        "id": "feeding1",
+        "kind": "feeding",
+        "at": {
+          "q": 16,
+          "r": 13
+        },
+        "name": "Ochre Flats"
+      },
+      {
+        "id": "shrine0",
+        "kind": "shrine",
+        "at": {
+          "q": 28,
+          "r": 6
+        },
+        "name": "Heron Shrine"
+      },
+      {
+        "id": "reactor1",
+        "kind": "reactor",
+        "at": {
+          "q": 10,
+          "r": 3
+        },
+        "name": "Lantern"
+      },
+      {
+        "id": "reactor3",
+        "kind": "reactor",
+        "at": {
+          "q": 20,
+          "r": 6
+        },
+        "name": "Weir"
+      },
+      {
+        "id": "relic2",
+        "kind": "relic",
+        "at": {
+          "q": 2,
+          "r": 11
+        },
+        "name": "The Sunken Hall"
+      },
+      {
+        "id": "town4",
+        "kind": "town",
+        "at": {
+          "q": 15,
+          "r": 8
+        },
+        "name": "Millrace"
+      },
+      {
+        "id": "town2",
+        "kind": "town",
+        "at": {
+          "q": 21,
+          "r": -9
+        },
+        "name": "Salt Steps"
+      },
+      {
+        "id": "shrine4",
+        "kind": "shrine",
+        "at": {
+          "q": 7,
+          "r": 0
+        },
+        "name": "Moss Shrine"
+      },
+      {
+        "id": "town0",
+        "kind": "town",
+        "at": {
+          "q": 9,
+          "r": 1
+        },
+        "name": "Low Bridge"
+      },
+      {
+        "id": "feeding3",
+        "kind": "feeding",
+        "at": {
+          "q": 16,
+          "r": -3
+        },
+        "name": "Amber Fen"
+      },
+      {
+        "id": "feeding4",
+        "kind": "feeding",
+        "at": {
+          "q": 29,
+          "r": -1
+        },
+        "name": "Sulphur Cut"
+      },
+      {
+        "id": "base1",
+        "kind": "base",
+        "at": {
+          "q": 5,
+          "r": 19
+        },
+        "name": "Gannet Field"
+      },
+      {
+        "id": "reactor0",
+        "kind": "reactor",
+        "at": {
+          "q": 3,
+          "r": 14
+        },
+        "name": "Halyard"
+      },
+      {
+        "id": "shrine2",
+        "kind": "shrine",
+        "at": {
+          "q": 11,
+          "r": 17
+        },
+        "name": "Wind Shrine"
+      },
+      {
+        "id": "shrine3",
+        "kind": "shrine",
+        "at": {
+          "q": 25,
+          "r": -11
+        },
+        "name": "Ash Shrine"
+      },
+      {
+        "id": "relic1",
+        "kind": "relic",
+        "at": {
+          "q": 13,
+          "r": 14
+        },
+        "name": "The Glass Cairn"
+      },
+      {
+        "id": "reactor2",
+        "kind": "reactor",
+        "at": {
+          "q": 8,
+          "r": 17
+        },
+        "name": "Marrow"
+      },
+      {
+        "id": "base2",
+        "kind": "base",
+        "at": {
+          "q": 19,
+          "r": 3
+        },
+        "name": "Station Rook"
+      },
+      {
+        "id": "feeding2",
+        "kind": "feeding",
+        "at": {
+          "q": 3,
+          "r": 5
+        },
+        "name": "Flint Vents"
+      },
+      {
+        "id": "feeding0",
+        "kind": "feeding",
+        "at": {
+          "q": 3,
+          "r": 17
+        },
+        "name": "Kelp Reach"
+      },
+      {
+        "id": "town1",
+        "kind": "town",
+        "at": {
+          "q": 15,
+          "r": 2
+        },
+        "name": "Quarry End"
+      },
+      {
+        "id": "lair0",
+        "kind": "lair",
+        "at": {
+          "q": 21,
+          "r": 9
+        },
+        "name": "The Deep Warren"
+      },
+      {
+        "id": "base0",
+        "kind": "base",
+        "at": {
+          "q": 6,
+          "r": 3
+        },
+        "name": "Camp Tern"
+      }
+    ]
+  },
+  "units": [
+    {
+      "id": "titan",
+      "seat": "titan",
+      "kind": "titan",
+      "at": {
+        "q": 31,
+        "r": -5
+      }
+    },
+    {
+      "id": "flyer",
+      "seat": "flyer",
+      "kind": "flyer",
+      "at": {
+        "q": 26,
+        "r": -9
+      }
+    },
+    {
+      "id": "burrower",
+      "seat": "burrower",
+      "kind": "burrower",
+      "at": {
+        "q": 21,
+        "r": 9
+      }
+    },
+    {
+      "id": "carrier",
+      "seat": "humans",
+      "kind": "carrier",
+      "at": {
+        "q": 30,
+        "r": 7
+      },
+      "strength": 5
+    },
+    {
+      "id": "ship",
+      "seat": "humans",
+      "kind": "ship",
+      "at": {
+        "q": 31,
+        "r": 7
+      },
+      "strength": 5
+    },
+    {
+      "id": "jets0",
+      "seat": "humans",
+      "kind": "aircraft",
+      "at": {
+        "q": 6,
+        "r": 18
+      },
+      "strength": 5
+    },
+    {
+      "id": "tanks0",
+      "seat": "humans",
+      "kind": "tank",
+      "at": {
+        "q": 5,
+        "r": 18
+      },
+      "strength": 5
+    },
+    {
+      "id": "jets1",
+      "seat": "humans",
+      "kind": "aircraft",
+      "at": {
+        "q": 20,
+        "r": 3
+      },
+      "strength": 5
+    },
+    {
+      "id": "tanks1",
+      "seat": "humans",
+      "kind": "tank",
+      "at": {
+        "q": 20,
+        "r": 2
+      },
+      "strength": 5
+    },
+    {
+      "id": "jets2",
+      "seat": "humans",
+      "kind": "aircraft",
+      "at": {
+        "q": 7,
+        "r": 3
+      },
+      "strength": 5
+    },
+    {
+      "id": "tanks2",
+      "seat": "humans",
+      "kind": "tank",
+      "at": {
+        "q": 7,
+        "r": 2
+      },
+      "strength": 5
+    }
+  ],
+  "paths": [
+    {
+      "id": "ruin",
+      "seat": "titan",
+      "title": "An empty skyline",
+      "reward": {
+        "type": "win"
+      },
+      "privateIntro": "The city was built on your back. Stand up.",
+      "plan": {
+        "type": "sequence",
+        "plans": [
+          {
+            "type": "step",
+            "step": {
+              "id": "ruin0",
+              "privateText": "Level five wards of the capital.",
+              "tell": "Wards go dark one after another.",
+              "condition": {
+                "type": "destroy",
+                "sites": {
+                  "kind": "district"
+                },
+                "count": 5
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "ruin1",
+              "privateText": "Level eight more wards.",
+              "tell": "Wards go dark one after another.",
+              "condition": {
+                "type": "destroy",
+                "sites": {
+                  "kind": "district"
+                },
+                "count": 8
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "drain",
+      "seat": "titan",
+      "title": "Three hearts",
+      "reward": {
+        "type": "win"
+      },
+      "privateIntro": "They buried three burning hearts in the hills. They were yours first.",
+      "plan": {
+        "type": "sequence",
+        "plans": [
+          {
+            "type": "step",
+            "step": {
+              "id": "drain0",
+              "privateText": "Drain the reactor at Weir.",
+              "tell": "The lights around Weir fail.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "reactor3"
+                  ]
+                },
+                "count": 1,
+                "cost": 4
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "drain1",
+              "privateText": "Drain the reactor at Lantern.",
+              "tell": "The lights around Lantern fail.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "reactor1"
+                  ]
+                },
+                "count": 1,
+                "cost": 4
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "drain2",
+              "privateText": "Drain the reactor at Marrow.",
+              "tell": "The lights around Marrow fail.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "reactor2"
+                  ]
+                },
+                "count": 1,
+                "cost": 4
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "hunt",
+      "seat": "titan",
+      "title": "The last witness",
+      "reward": {
+        "type": "win"
+      },
+      "privateIntro": "A thousand years ago one family bound you. One of them is still alive. You can smell it.",
+      "plan": {
+        "type": "sequence",
+        "plans": [
+          {
+            "type": "step",
+            "step": {
+              "id": "hunt0",
+              "privateText": "Follow the scent through Salt Steps.",
+              "tell": "Salt Steps is searched and left standing.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "town2"
+                  ]
+                },
+                "count": 1,
+                "cost": 4
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "hunt1",
+              "privateText": "Follow the scent through Nine Wells.",
+              "tell": "Nine Wells is searched and left standing.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "town3"
+                  ]
+                },
+                "count": 1,
+                "cost": 4
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "hunt2",
+              "privateText": "Take the last of the family at Quarry End.",
+              "tell": "Refugees gather at Quarry End.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "town1"
+                  ]
+                },
+                "count": 1,
+                "cost": 4
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "flyer-shrines",
+      "seat": "flyer",
+      "title": "The sleeping bells",
+      "reward": {
+        "type": "upgrade",
+        "attack": {
+          "lever": "upgradeAttack"
+        },
+        "health": {
+          "lever": "upgradeHealth"
+        }
+      },
+      "privateIntro": "Three bells were hung to keep you asleep. Take back what they hold.",
+      "plan": {
+        "type": "sequence",
+        "plans": [
+          {
+            "type": "step",
+            "step": {
+              "id": "flyer-shrine0",
+              "privateText": "Wake the Ash Shrine.",
+              "tell": "The Ash Shrine is found spent.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "shrine3"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "flyer-shrine1",
+              "privateText": "Wake the Bell Shrine.",
+              "tell": "The Bell Shrine is found spent.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "shrine1"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "flyer-shrine2",
+              "privateText": "Wake the Heron Shrine.",
+              "tell": "The Heron Shrine is found spent.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "shrine0"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "flyer-hunger",
+      "seat": "flyer",
+      "title": "Hunger tide",
+      "reward": {
+        "type": "upgrade",
+        "attack": {
+          "lever": "upgradeAttack"
+        },
+        "health": {
+          "lever": "upgradeHealth"
+        }
+      },
+      "privateIntro": "You are too small for what is coming. Eat.",
+      "plan": {
+        "type": "sequence",
+        "plans": [
+          {
+            "type": "step",
+            "step": {
+              "id": "flyer-feed0",
+              "privateText": "Feed at Amber Fen.",
+              "tell": "Amber Fen is stripped bare.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "feeding3"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "flyer-feed1",
+              "privateText": "Feed at Sulphur Cut.",
+              "tell": "Sulphur Cut is stripped bare.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "feeding4"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "flyer-feed2",
+              "privateText": "Feed at Kelp Reach.",
+              "tell": "Kelp Reach is stripped bare.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "feeding0"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "flyer-relic",
+      "seat": "flyer",
+      "title": "The long return",
+      "reward": {
+        "type": "upgrade",
+        "attack": {
+          "lever": "upgradeAttack"
+        },
+        "health": {
+          "lever": "upgradeHealth"
+        }
+      },
+      "privateIntro": "Something of yours was taken and put on show. Bring it home.",
+      "plan": {
+        "type": "sequence",
+        "plans": [
+          {
+            "type": "step",
+            "step": {
+              "id": "flyer-relic0",
+              "privateText": "Find what was hidden in The Glass Cairn.",
+              "tell": "The Glass Cairn is broken open.",
+              "condition": {
+                "type": "reach",
+                "sites": {
+                  "ids": [
+                    "relic1"
+                  ]
+                },
+                "count": 1
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "flyer-relic1",
+              "privateText": "Carry it back to The High Roost.",
+              "tell": "Something heavy is carried towards The High Roost.",
+              "condition": {
+                "type": "carry",
+                "from": "relic1",
+                "to": "lair1"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "burrower-shrines",
+      "seat": "burrower",
+      "title": "The sleeping bells",
+      "reward": {
+        "type": "upgrade",
+        "attack": {
+          "lever": "upgradeAttack"
+        },
+        "health": {
+          "lever": "upgradeHealth"
+        }
+      },
+      "privateIntro": "Three bells were hung to keep you asleep. Take back what they hold.",
+      "plan": {
+        "type": "sequence",
+        "plans": [
+          {
+            "type": "step",
+            "step": {
+              "id": "burrower-shrine0",
+              "privateText": "Wake the Wind Shrine.",
+              "tell": "The Wind Shrine is found spent.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "shrine2"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "burrower-shrine1",
+              "privateText": "Wake the Bell Shrine.",
+              "tell": "The Bell Shrine is found spent.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "shrine1"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "burrower-shrine2",
+              "privateText": "Wake the Moss Shrine.",
+              "tell": "The Moss Shrine is found spent.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "shrine4"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "burrower-hunger",
+      "seat": "burrower",
+      "title": "Hunger tide",
+      "reward": {
+        "type": "upgrade",
+        "attack": {
+          "lever": "upgradeAttack"
+        },
+        "health": {
+          "lever": "upgradeHealth"
+        }
+      },
+      "privateIntro": "You are too small for what is coming. Eat.",
+      "plan": {
+        "type": "sequence",
+        "plans": [
+          {
+            "type": "step",
+            "step": {
+              "id": "burrower-feed0",
+              "privateText": "Feed at Ochre Flats.",
+              "tell": "Ochre Flats is stripped bare.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "feeding1"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "burrower-feed1",
+              "privateText": "Feed at Sulphur Cut.",
+              "tell": "Sulphur Cut is stripped bare.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "feeding4"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "burrower-feed2",
+              "privateText": "Feed at Amber Fen.",
+              "tell": "Amber Fen is stripped bare.",
+              "condition": {
+                "type": "interact",
+                "sites": {
+                  "ids": [
+                    "feeding3"
+                  ]
+                },
+                "count": 1,
+                "cost": 2
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "burrower-relic",
+      "seat": "burrower",
+      "title": "The long return",
+      "reward": {
+        "type": "upgrade",
+        "attack": {
+          "lever": "upgradeAttack"
+        },
+        "health": {
+          "lever": "upgradeHealth"
+        }
+      },
+      "privateIntro": "Something of yours was taken and put on show. Bring it home.",
+      "plan": {
+        "type": "sequence",
+        "plans": [
+          {
+            "type": "step",
+            "step": {
+              "id": "burrower-relic0",
+              "privateText": "Find what was hidden in The Sunken Hall.",
+              "tell": "The Sunken Hall is broken open.",
+              "condition": {
+                "type": "reach",
+                "sites": {
+                  "ids": [
+                    "relic2"
+                  ]
+                },
+                "count": 1
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "burrower-relic1",
+              "privateText": "Carry it back to The Deep Warren.",
+              "tell": "Something heavy is carried towards The Deep Warren.",
+              "condition": {
+                "type": "carry",
+                "from": "relic2",
+                "to": "lair0"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "needle",
+      "seat": "humans",
+      "title": "Glass needle",
+      "reward": {
+        "type": "weapon",
+        "site": "base0",
+        "damage": {
+          "lever": "weaponDamage"
+        },
+        "range": 30
+      },
+      "privateIntro": "There is a gap in its hide. Fly close enough to find it.",
+      "plan": {
+        "type": "sequence",
+        "plans": [
+          {
+            "type": "step",
+            "step": {
+              "id": "needle0",
+              "privateText": "Bring home one reading.",
+              "tell": "A squad attacks and heads for base.",
+              "condition": {
+                "type": "sample",
+                "method": "close",
+                "count": 1
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "needle1",
+              "privateText": "Bring home the rest.",
+              "tell": "Squads keep attacking the same way.",
+              "condition": {
+                "type": "sample",
+                "method": "close",
+                "count": 2
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "echo",
+      "seat": "humans",
+      "title": "Echo net",
+      "reward": {
+        "type": "weapon",
+        "site": "base0",
+        "damage": {
+          "lever": "weaponDamage"
+        },
+        "range": 30
+      },
+      "privateIntro": "Its bones ring when it is struck. Listen from two tiles away.",
+      "plan": {
+        "type": "sequence",
+        "plans": [
+          {
+            "type": "step",
+            "step": {
+              "id": "echo0",
+              "privateText": "Bring home one reading.",
+              "tell": "A squad attacks and heads for base.",
+              "condition": {
+                "type": "sample",
+                "method": "standoff",
+                "count": 1
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "echo1",
+              "privateText": "Bring home the rest.",
+              "tell": "Squads keep attacking the same way.",
+              "condition": {
+                "type": "sample",
+                "method": "standoff",
+                "count": 2
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "lights",
+      "seat": "humans",
+      "title": "Keep the lights on",
+      "reward": {
+        "type": "none"
+      },
+      "privateIntro": "There is no weapon. There is you, and there are the others. Buy them time.",
+      "plan": {
+        "type": "sequence",
+        "plans": [
+          {
+            "type": "step",
+            "step": {
+              "id": "lights0",
+              "privateText": "Bring home one reading, so it keeps wondering.",
+              "tell": "A squad attacks and heads for base.",
+              "condition": {
+                "type": "sample",
+                "method": "close",
+                "count": 1
+              }
+            }
+          },
+          {
+            "type": "step",
+            "step": {
+              "id": "lights1",
+              "privateText": "Keep at least one base standing.",
+              "tell": "Squads stay near the bases.",
+              "condition": {
+                "type": "protect",
+                "sites": {
+                  "kind": "base"
+                },
+                "count": 1
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "oldwound",
+      "title": "The old wound",
+      "after": [],
+      "trigger": {
+        "type": "healthBelow",
+        "seat": "titan",
+        "percent": 50
+      },
+      "effects": [
+        {
+          "type": "announce",
+          "to": "all",
+          "text": "It is bleeding. It can be hurt."
+        }
+      ]
+    },
+    {
+      "id": "blackout",
+      "title": "Blackout",
+      "after": [],
+      "trigger": {
+        "type": "sitesDestroyed",
+        "sites": {
+          "kind": "district"
+        },
+        "count": 5
+      },
+      "effects": [
+        {
+          "type": "announce",
+          "to": "all",
+          "text": "The capital has lost power. The evacuation is over."
+        },
+        {
+          "type": "bonus",
+          "seat": "humans",
+          "bonus": "target",
+          "uses": 1
+        }
+      ]
+    },
+    {
+      "id": "stormfront",
+      "title": "Storm front",
+      "after": [],
+      "trigger": {
+        "type": "round",
+        "round": 7
+      },
+      "effects": [
+        {
+          "type": "shift",
+          "lever": "titanSight",
+          "by": -1
+        },
+        {
+          "type": "shift",
+          "lever": "allySight",
+          "by": -1
+        },
+        {
+          "type": "announce",
+          "to": "all",
+          "text": "A storm front is crossing the country. Nobody can see far."
+        }
+      ]
+    },
+    {
+      "id": "refuge",
+      "title": "The last refuge",
+      "after": [],
+      "trigger": {
+        "type": "stepDone",
+        "step": "hunt1"
+      },
+      "effects": [
+        {
+          "type": "reveal",
+          "site": "town1",
+          "to": "all"
+        },
+        {
+          "type": "announce",
+          "to": "all",
+          "text": "Every road out of the hills is full. They are all going to Quarry End."
+        }
+      ]
+    }
+  ],
+  "deals": [
+    {
+      "id": "deal1",
+      "weight": 1,
+      "events": [],
+      "paths": {
+        "titan": "hunt",
+        "humans": "lights",
+        "flyer": "flyer-hunger",
+        "burrower": "burrower-hunger"
+      }
+    },
+    {
+      "id": "deal2",
+      "weight": 1,
+      "events": [],
+      "paths": {
+        "titan": "drain",
+        "humans": "needle",
+        "flyer": "flyer-shrines",
+        "burrower": "burrower-relic"
+      }
+    },
+    {
+      "id": "deal3",
+      "weight": 1,
+      "events": [],
+      "paths": {
+        "titan": "hunt",
+        "humans": "echo",
+        "flyer": "flyer-shrines",
+        "burrower": "burrower-hunger"
+      }
+    },
+    {
+      "id": "deal4",
+      "weight": 1,
+      "events": [],
+      "paths": {
+        "titan": "drain",
+        "humans": "lights",
+        "flyer": "flyer-shrines",
+        "burrower": "burrower-relic"
+      }
+    },
+    {
+      "id": "deal5",
+      "weight": 1,
+      "events": [],
+      "paths": {
+        "titan": "hunt",
+        "humans": "needle",
+        "flyer": "flyer-relic",
+        "burrower": "burrower-shrines"
+      }
+    },
+    {
+      "id": "deal6",
+      "weight": 1,
+      "events": [],
+      "paths": {
+        "titan": "ruin",
+        "humans": "echo",
+        "flyer": "flyer-relic",
+        "burrower": "burrower-relic"
+      }
+    },
+    {
+      "id": "deal7",
+      "weight": 1,
+      "events": [],
+      "paths": {
+        "titan": "ruin",
+        "humans": "needle",
+        "flyer": "flyer-relic",
+        "burrower": "burrower-shrines"
+      }
+    },
+    {
+      "id": "deal8",
+      "weight": 1,
+      "events": [],
+      "paths": {
+        "titan": "ruin",
+        "humans": "lights",
+        "flyer": "flyer-hunger",
+        "burrower": "burrower-shrines"
+      }
+    },
+    {
+      "id": "deal9",
+      "weight": 1,
+      "events": [],
+      "paths": {
+        "titan": "drain",
+        "humans": "echo",
+        "flyer": "flyer-hunger",
+        "burrower": "burrower-hunger"
+      }
+    }
+  ],
+  "levers": {
+    "roundLimit": 16,
+    "titanActions": 5,
+    "allyActions": 6,
+    "titanHealth": 30,
+    "allyHealth": 12,
+    "titanAttack": 5,
+    "allyAttack": 2,
+    "upgradeAttack": 2,
+    "upgradeHealth": 6,
+    "weaponDamage": 14,
+    "launcherHealth": 3,
+    "samplesNeeded": 3,
+    "barrages": 4,
+    "titanSight": 4,
+    "allySight": 4,
+    "squadsPerRound": 0,
+    "squadCap": 6,
+    "breathCooldown": 3,
+    "sampleBonusUses": 1
+  },
+  "art": {
+    "palette": {
+      "land": "#31494a",
+      "sea": "#132934",
+      "city": "#ddaa5b",
+      "titan": "#94eeec",
+      "humans": "#fc745d",
+      "sites": "#f8d189"
+    },
+    "monsters": {
+      "titan": {
+        "name": "Sounder",
+        "silhouette": "A walking reef with a high arched mantle"
+      },
+      "flyer": {
+        "name": "Veil",
+        "silhouette": "A split-winged kite with a long forked keel"
+      },
+      "burrower": {
+        "name": "Gravel",
+        "silhouette": "A broad six-legged excavator with shovel jaws"
+      }
+    }
+  },
+  "source": "assembled"
+}
